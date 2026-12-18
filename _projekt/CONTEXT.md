@@ -20,11 +20,17 @@ Ostatnia aktualizacja: 18.12.2026
 - Znak rozpoznawczy: duży zaokrąglony prawy dolny róg (`--radius-signature: 3.5rem`) na zdjęciach i kartach. Bez logo „S” w tle i bez ikony statku.
 - Skala nagłówków: `h-display` (hero), `h-page` (H1 podstron), `h-section` (H2), `h-card` (H3) + `eyebrow` (zielone wersaliki, BEZ kreski – Marcin: kreski kojarzą się z AI). Unikamy myślników (–) w nagłówkach i własnych tekstach.
 - Hero strony głównej: oryginalna panorama terminalu (silekol-design-terminal-panorama.jpg) – klient ją lubi.
-- Ikony social w top barze i stopce to placeholdery (`#`), czekamy na adresy od klienta.
-- Header: granatowy top bar (adres, e-mail, Dokumenty, Grupa Silekol, social LinkedIn/FB/IG/YT), menu 84 px, aktywna pozycja podkreślona gradientem, „Panel Klienta” jako przycisk (`menu-item--cta`), podmenu Oferta w 2 kolumnach.
-- Logika: każda usługa/towar ma własną podstronę z H1 = nazwa, okruszkami i panelem bocznym (rodzeństwo + kontakt). Home i menu linkują do `/oferta/#przeladunki` i `/oferta/#towary`.
+- Ikony social w top barze i stopce to placeholdery (`#`): LinkedIn, Instagram, YouTube. Facebooka klient nie ma (usunięty 18.12).
+- Telefon: +48 695 888 550 (top bar, stopka, Kontakt). Domena „andreas.szczecin.pl” ma zniknąć wszędzie – czekamy na nową domenę od Marcina.
+- Hero strony głównej od tabletu: wysokość = okno minus header i wystająca część pasa liczb, żeby liczby były widoczne bez przewijania.
+- Zdjęcia przy sekcjach wyrównane do górnej krawędzi H2 (nie eyebrow): Home „O terminalu”, tabela rat w Infrastrukturze. Firma: zdjęcie na wysokość kolumny tekstu, kadr przycinany od góry.
+- Infrastruktura, Nabrzeże: wiersz 1 = nagłówek + opis | zdjęcie, wiersz 2 = dwa boksy Snop N / Snop S.
+- Materiały promocyjne: loga sponsorów w dużych kwadratowych kaflach (pliki źródłowe są małe – ostrzejsze wersje SVG/PNG od klienta).
+- Header: granatowy top bar (adres, telefon, e-mail, Dokumenty, Grupa Silekol, social LinkedIn/IG/YT), menu 84 px, aktywna pozycja podkreślona gradientem, „Panel Klienta” jako przycisk (`menu-item--cta`), podmenu Oferta w 2 kolumnach.
+- Logika: każda usługa/towar ma własną podstronę z H1 = nazwa i okruszkami. Układ od 1280 px: 3 kolumny (menu podstron | opis | „Zapytaj o ofertę”), 1024–1279 px: menu i zapytanie w lewej kolumnie, telefon: opis, zapytanie, menu. Home i menu linkują do `/oferta/#przeladunki` i `/oferta/#towary`.
 - Historia: pionowa oś czasu (linia po lewej, daty po lewej od linii na desktopie), finał 2026 = zielona karta wyrównana do lewej, linia kończy się na jej kropce.
-- Stopka: pas CTA (oprócz Kontaktu) + 4 kolumny + dolny pasek.
+- Stopka: pas CTA (oprócz Kontaktu) + 4 kolumny + dolny pasek. Adres w stopce w 3 liniach (nazwa / ulica / kod i miasto).
+- Prototyp: przejścia Barba wyłączone (względne linki psuły się po podmianie kontenera); w WordPressie zostają.
 
 ## Stan prac
 - [x] Audyt 15 podstron (AUDYT.md)
@@ -32,7 +38,9 @@ Ostatnia aktualizacja: 18.12.2026
 - [x] Prototyp wszystkich podstron, zweryfikowany przy 1440 / 1024 / 820 / 390 px (bez błędów JS, brakujących assetów i poziomego przewijania; menu mobilne, podmenu, Barba i kotwice działają)
 - [ ] Akceptacja Marcina / klienta
 - [ ] Przeniesienie do Blade przez deva (WDROZENIE-DEV.md)
-- [ ] Dane od klienta: e-mail w domenie STN, telefon, NIP, linki social, PDF-y dokumentów, drugi film, wersje językowe
+- [x] Poprawki Marcina z 18.12 (runda 1)
+- [ ] Nowa domena (e-mail) od Marcina
+- [ ] Dane od klienta: e-mail w domenie STN, NIP, linki social, PDF-y dokumentów, drugi film, wersje językowe
 
 ## Podgląd online
 - Osobne publiczne repo `marcinraczynski/silekol-terminal-nord` (GitHub Pages z main, katalog główny): https://marcinraczynski.github.io/silekol-terminal-nord/ (od 18.12.2026).
