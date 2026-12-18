@@ -30,7 +30,7 @@ Ostatnia aktualizacja: 18.12.2026
 - Logika: każda usługa/towar ma własną podstronę z H1 = nazwa i okruszkami. Układ od 1280 px: 3 kolumny (menu podstron | opis | „Zapytaj o ofertę”), 1024–1279 px: menu i zapytanie w lewej kolumnie, telefon: opis, zapytanie, menu. Home i menu linkują do `/oferta/#przeladunki` i `/oferta/#towary`.
 - Historia: pionowa oś czasu (linia po lewej, daty po lewej od linii na desktopie), finał 2026 = zielona karta wyrównana do lewej, linia kończy się na jej kropce.
 - Typografia: jednoliterowe spójniki/przyimki (a, i, o, u, w, z) sklejane z następnym słowem (&nbsp;, funkcja typo() w build.py – w WP do zrobienia filtrem lub ręcznie w ACF), nagłówki `text-wrap: balance`, akapity `text-wrap: pretty`.
-- Zdjęcia terminalu (bez packshotów produktów i bez archiwalnego elewatora) po korekcie „B+” (jaśniej, cieplej, mocniejsza saturacja) – `foto/grade.py` preset 3, oryginały w `foto/oryginaly/` (18.12 wieczorem, wybór Marcina).
+- Zdjęcia terminalu (bez packshotów produktów i bez archiwalnego elewatora) po korekcie „D” (jaśniej, minimalnie cieplej, lekko więcej nasycenia; wersja B+ była za żółta) – `foto/grade.py` preset 5, oryginały w `foto/oryginaly/` (18.12 wieczorem, wybór Marcina).
 - Stopka: pas CTA (oprócz Kontaktu) + 4 kolumny + dolny pasek. Adres w stopce w 3 liniach (nazwa / ulica / kod i miasto).
 - Prototyp: przejścia Barba wyłączone (względne linki psuły się po podmianie kontenera); w WordPressie zostają.
 

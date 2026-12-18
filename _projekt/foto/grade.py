@@ -2,7 +2,9 @@
 import numpy as np
 from PIL import Image
 
-P = {3: dict(mid=0.54, mix=0.9, warm=(1.045, 1.01, 0.94), vib=0.30, shadow=0.10, sat=1.10),
+P = {4: dict(mid=0.54, mix=0.9, warm=(1.0, 1.0, 1.0), vib=0.22, shadow=0.10, sat=1.04),
+     5: dict(mid=0.54, mix=0.9, warm=(1.012, 1.0, 0.988), vib=0.18, shadow=0.10, sat=1.0),
+     3: dict(mid=0.54, mix=0.9, warm=(1.045, 1.01, 0.94), vib=0.30, shadow=0.10, sat=1.10),
      1: dict(mid=0.50, mix=0.65, warm=(1.025, 1.0, 0.965), vib=0.10, shadow=0.06),
      2: dict(mid=0.54, mix=0.9, warm=(1.045, 1.01, 0.94), vib=0.18, shadow=0.10)}
 
