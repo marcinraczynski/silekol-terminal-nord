@@ -74,6 +74,9 @@ Pomocnicze: `section`, `section--mist`, `section-head(--row)`, `h-section`, `h-c
 - E-mail: snop@silekolnord.pl (domena silekolnord.pl, nigdzie „andreas.szczecin.pl”), telefon +48 695 888 550, adres ul. Nad Odrą 72, 71-820 Szczecin. W stopce adres w trzech liniach.
 - Zdjęcie w historii: `stn/historia-terminal-*.jpg` (dawniej `historia-andreas-*`).
 
+## Zdjęcia
+- Zdjęcia terminalu w `zdjecia-stn/` (i panorama / widok z lotu ptaka z `2026/11`) mają już korektę jasności, ciepła i nasycenia – wgraj je zamiast obecnych. Packshoty produktów i archiwalne zdjęcie elewatora są bez zmian.
+
 ## Inne
 - `<html lang="pl-PL">`, tytuł witryny „Silekol Terminal Nord”.
 - `_fonts.css`: zamiast `http://silekol.local/.../@/src/fonts/` ścieżka `../../fonts/` (Vite ją rozwiąże). ExtraBold jako `font-weight: 800`.
