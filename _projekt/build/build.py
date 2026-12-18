@@ -649,8 +649,8 @@ for s, t, *_ in PRZELADUNKI + [(a, b, c) for a, b, c, _ in TOWARY]:
     PAGES[s] = (t, (lambda s=s: detail(s)), s)
 
 # ---------------------------------------------------------------- składanie
-# tylko prototyp: przy otwarciu z dysku (file://) Barba nie może używać history.pushState – wyłączamy ją dla linków
-PREVIEW_JS = ('<script>if(location.protocol==="file:")document.addEventListener("DOMContentLoaded",function(){'
+# tylko prototyp: Barba wyłączona dla wszystkich linków (statyczne ścieżki względne psują się po podmianie kontenera; na file:// brak pushState)
+PREVIEW_JS = ('<script>document.addEventListener("DOMContentLoaded",function(){'
               'document.querySelectorAll("a[href]").forEach(function(a){a.setAttribute("data-barba-prevent","")})});</script>')
 
 def relativize(doc, depth):
