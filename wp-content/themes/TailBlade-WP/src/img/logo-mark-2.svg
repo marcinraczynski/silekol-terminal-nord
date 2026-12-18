@@ -1,0 +1,15 @@
+<svg id="Inteligentny_obiekt_wektorowy" data-name="Inteligentny obiekt wektorowy" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="484" height="508" viewBox="0 0 484 508">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_9" data-name="Rectangle 9" width="484" height="508" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Inteligentny_obiekt_wektorowy-2" data-name="Inteligentny obiekt wektorowy" opacity="0.502">
+    <g id="Group_6" data-name="Group 6">
+      <g id="Group_5" data-name="Group 5" clip-path="url(#clip-path)">
+        <path id="Path_19" data-name="Path 19" d="M132,172.6v58.3H396V335.4c0,43.947-34.581,80.242-76.453,80.242H0v58.306C0,492.393,14.863,508,32.447,508h287.1C410,508,484,430.327,484,335.4V138.548H164.445C146.866,138.546,132,154.151,132,172.6" fill="#fff" fill-rule="evenodd"/>
+        <path id="Path_20" data-name="Path 20" d="M451.553,0H164.445C74,0,0,77.671,0,172.6v196.85H319.55c17.584,0,32.448-15.605,32.448-34.056v-58.3H88V172.6c0-43.947,34.581-80.242,76.448-80.242H484V34.055C484,15.605,469.137,0,451.553,0" fill="#fff" fill-rule="evenodd"/>
+      </g>
+    </g>
+  </g>
+</svg>

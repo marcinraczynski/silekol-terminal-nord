@@ -1,0 +1,81 @@
+@layer components {
+  article.text {
+    @apply font-body text-base leading-relaxed;
+    color: var(--color-ink);
+    overflow-wrap: anywhere;
+
+    & > * + * {
+      margin-block-start: 1em;
+    }
+
+    & :is(h2, h3, h4) {
+      @apply font-bold leading-tight;
+      color: var(--color-navy);
+      margin-block: 2em 0.6em;
+    }
+
+    & h2 {
+      @apply text-xl md:text-2xl;
+    }
+
+    & :is(h3, h4) {
+      @apply text-lg;
+    }
+
+    & > :first-child {
+      margin-block-start: 0;
+    }
+
+    & :is(ul, ol) {
+      padding-inline-start: 1.6em;
+    }
+
+    & ul { list-style: disc; }
+    & ol { list-style: decimal; }
+    & li + li { margin-block-start: 0.35em; }
+    & li::marker { color: var(--color-accent); }
+
+    & a {
+      @apply underline underline-offset-2;
+      color: var(--color-main);
+    }
+
+    & a:hover {
+      color: var(--color-accent);
+    }
+
+    & table {
+      @apply w-full border-collapse text-left text-base;
+    }
+
+    & :is(th, td) {
+      @apply p-3 align-top;
+      border: 1px solid var(--color-line);
+    }
+
+    & :is(thead, th) {
+      background: var(--color-navy);
+      color: #fff;
+    }
+
+    & .wp-block-table {
+      overflow-x: auto;
+    }
+
+    @media (width < 48rem) {
+      & table {
+        min-width: 40rem;
+      }
+
+      & table:not(.wp-block-table table) {
+        display: block;
+        min-width: 0;
+        overflow-x: auto;
+      }
+
+      & table:not(.wp-block-table table) :is(th, td) {
+        min-width: 10rem;
+      }
+    }
+  }
+}

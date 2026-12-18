@@ -1,0 +1,15 @@
+{
+  "require": {
+    "eftec/bladeone": "^4.13",
+    "filp/whoops": "^2.16",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "scripts": {
+    "post-install-cmd": [
+      "rm composer.lock"
+    ],
+    "post-update-cmd": [
+      "rm composer.lock"
+    ]
+  }
+}

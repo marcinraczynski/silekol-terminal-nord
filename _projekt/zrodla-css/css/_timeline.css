@@ -1,0 +1,212 @@
+@layer components {
+  /*
+   * Oś czasu (Historia)
+   * Pionowa linia po lewej, kropka przy każdym etapie.
+   * Ostatni etap (.timeline__item--final) to zielona karta wyrównana do lewej,
+   * a linia kończy się na jej kropce – wizualnie „ostatni punkt osi”.
+   */
+  .timeline {
+    --tl-x: 11px;          /* środek linii od lewej krawędzi */
+    --tl-gap: 2.75rem;     /* odstęp treści od linii */
+    --tl-dot: 14px;
+    --tl-dot-top: 0.45rem;
+    position: relative;
+    display: grid;
+  }
+
+  @media (width >= 64rem) {
+    .timeline {
+      --tl-x: 168px;
+      --tl-gap: 3rem;
+    }
+  }
+
+  .timeline__item {
+    position: relative;
+    display: grid;
+    gap: 0.5rem 0;
+    padding-left: calc(var(--tl-x) + var(--tl-gap));
+    padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  /* odcinek linii dla każdego etapu */
+  .timeline__item::before {
+    content: '';
+    position: absolute;
+    top: calc(var(--tl-dot-top) + var(--tl-dot) / 2);
+    bottom: calc((var(--tl-dot-top) + var(--tl-dot) / 2) * -1);
+    left: calc(var(--tl-x) - 1px);
+    width: 2px;
+    background: linear-gradient(180deg, var(--color-main), var(--color-sea));
+  }
+
+  /* kropka */
+  .timeline__item::after {
+    content: '';
+    position: absolute;
+    top: var(--tl-dot-top);
+    left: calc(var(--tl-x) - var(--tl-dot) / 2);
+    width: var(--tl-dot);
+    height: var(--tl-dot);
+    border: 3px solid #fff;
+    border-radius: 999px;
+    background: var(--color-main);
+    box-shadow: 0 0 0 2px var(--color-main);
+  }
+
+  .timeline__date {
+    font-size: 0.8125rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: var(--color-main);
+  }
+
+  @media (width >= 64rem) {
+    /* data po lewej stronie linii */
+    .timeline__date {
+      position: absolute;
+      top: 0.15rem;
+      left: 0;
+      width: calc(var(--tl-x) - 1.75rem);
+      text-align: right;
+      font-size: 0.9375rem;
+      white-space: nowrap;
+    }
+  }
+
+  .timeline__title {
+    font-size: clamp(1.25rem, 1.05rem + 0.7vw, 1.625rem);
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-navy);
+  }
+
+  .timeline__body {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+  }
+
+  @media (width >= 64rem) {
+    .timeline__body--media {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+      gap: 2.5rem;
+      align-items: start;
+    }
+  }
+
+  .timeline__figure {
+    overflow: hidden;
+    border-radius: 0.75rem 0.75rem 2rem 0.75rem;
+    box-shadow: var(--shadow-card);
+  }
+
+  .timeline__figure img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  .timeline__figure figcaption {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.8125rem;
+    color: var(--color-muted);
+    background: #fff;
+  }
+
+  /* ---------- ostatni punkt osi ---------- */
+  .timeline__item--final {
+    padding-bottom: 0;
+  }
+
+  /* linia schodzi tylko do kropki karty (nie dalej) */
+  .timeline__item--final::before {
+    bottom: auto;
+    top: 0;
+    height: calc(var(--tl-final-dot) );
+    background: linear-gradient(180deg, var(--color-sea), var(--color-accent));
+  }
+
+  .timeline__item--final {
+    --tl-final-dot: 3.25rem;  /* wysokość kropki względem góry karty */
+  }
+
+  .timeline__item--final::after {
+    top: calc(var(--tl-final-dot) - 11px);
+    left: calc(var(--tl-x) - 11px);
+    width: 22px;
+    height: 22px;
+    border-width: 4px;
+    background: var(--color-accent);
+    box-shadow: 0 0 0 2px var(--color-accent), 0 0 0 10px rgb(0 151 95 / 0.18);
+  }
+
+  @media (width >= 64rem) {
+    .timeline__item--final .timeline__date {
+      top: calc(var(--tl-final-dot) - 0.7rem);
+      color: var(--color-accent);
+    }
+  }
+
+  .timeline__card {
+    position: relative;
+    display: grid;
+    gap: 1rem;
+    padding: clamp(1.75rem, 4vw, 2.75rem);
+    border-radius: 1rem 1rem var(--radius-signature) 1rem;
+    background: var(--gradient-green);
+    color: rgb(255 255 255 / 0.9);
+    text-align: left;
+    box-shadow: 0 24px 48px -24px rgb(0 128 79 / 0.6);
+  }
+
+  /* mały „łącznik” od linii do karty */
+  .timeline__card::before {
+    content: '';
+    position: absolute;
+    top: calc(var(--tl-final-dot) - 1px);
+    left: calc(var(--tl-gap) * -1 + 11px);
+    width: calc(var(--tl-gap) - 11px);
+    height: 2px;
+    background: var(--color-accent);
+  }
+
+  .timeline__card .timeline__date {
+    position: static;
+    width: auto;
+    text-align: left;
+    color: #b8f0d6;
+  }
+
+  .timeline__card .timeline__title {
+    color: #fff;
+  }
+
+  @media (width >= 64rem) {
+    .timeline__card {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 320px);
+      column-gap: 2.5rem;
+      align-items: center;
+    }
+
+    .timeline__card > :not(.timeline__card-media) {
+      grid-column: 1;
+    }
+
+    .timeline__card-media {
+      grid-column: 2;
+      grid-row: 1 / span 4;
+    }
+  }
+
+  .timeline__card-media {
+    overflow: hidden;
+    border-radius: 0.75rem 0.75rem 2rem 0.75rem;
+  }
+
+  .timeline__card-media img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+}

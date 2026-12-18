@@ -1,0 +1,430 @@
+@layer components {
+  /* ---------- Top bar (kontakt + social media) ---------- */
+  .topbar {
+    background: var(--color-navy);
+    color: rgb(255 255 255 / 0.78);
+    font-size: 0.8125rem;
+    line-height: 1;
+  }
+
+  .topbar__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    min-height: 40px;
+  }
+
+  .topbar__list {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .topbar__list a,
+  .topbar__list span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+  }
+
+  .topbar__list svg {
+    width: 15px;
+    height: 15px;
+    color: #5fd0a3;
+  }
+
+  .topbar a:hover {
+    color: #fff;
+  }
+
+  .topbar__right {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .topbar__divider {
+    width: 1px;
+    height: 16px;
+    background: rgb(255 255 255 / 0.2);
+  }
+
+  @media (width < 64rem) {
+    .topbar__hide-md { display: none !important; }
+  }
+
+  @media (width < 48rem) {
+    .topbar { display: none; }
+  }
+
+  /* ---------- Social media (top bar, menu mobilne, stopka) ---------- */
+  .social {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .social a {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    color: inherit;
+  }
+
+  .social svg {
+    width: 15px;
+    height: 15px;
+    fill: currentColor;
+  }
+
+  .social a:hover {
+    background: rgb(255 255 255 / 0.12);
+    color: #fff;
+  }
+
+  .social--lg a {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgb(255 255 255 / 0.18);
+  }
+
+  .social--lg svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  /* ---------- Header ---------- */
+  .site-header {
+    top: 0;
+    background: rgb(255 255 255 / 0.96);
+    backdrop-filter: saturate(160%) blur(10px);
+    color: var(--color-ink);
+    box-shadow: 0 1px 0 var(--color-line);
+  }
+
+  /* WordPress scrolls the admin bar with the page at 600px and below. */
+  @media (width > 600px) {
+    body:has(#wpadminbar) .site-header {
+      top: var(--wp-admin--admin-bar--height, 0px);
+    }
+  }
+
+  .site-header__logo img {
+    width: auto;
+    height: 46px;
+  }
+
+  @media (width >= 64rem) {
+    .site-header__logo img { height: 52px; }
+  }
+
+  .site-header [data-burger='wrap'] {
+    @apply hidden;
+  }
+
+  .header-menu a,
+  .header-menu .menu-heading {
+    @apply block py-2;
+  }
+
+  .header-menu a:hover,
+  .header-menu a:focus-visible {
+    color: var(--color-main);
+  }
+
+  .header-menu a[aria-current='page'],
+  .header-menu .current-menu-item > a,
+  .header-menu .current-menu-ancestor > a {
+    color: var(--color-main);
+  }
+
+  .header-menu .submenu-toggle {
+    @apply hidden;
+  }
+
+  /* Nagłówki grup w „Oferta” (Przeładunki / Towary) */
+  .header-menu .sub-menu > .menu-item-has-children > :is(span, a) {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  .header-menu .sub-menu .sub-menu a {
+    @apply flex items-center gap-2;
+  }
+
+  /* Wyróżniony przycisk w menu (Panel Klienta) – klasa CSS dodana w WP › Menu › „Klasy CSS”: menu-item--cta */
+  .header-menu > .menu-item--cta > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px 999px 999px 999px;
+    background: var(--gradient-brand);
+    color: #fff !important;
+    font-weight: 600;
+    padding: 0.7rem 1.35rem;
+    box-shadow: 0 6px 16px -6px rgb(0 95 171 / 0.55);
+  }
+
+  .header-menu > .menu-item--cta > a:hover {
+    box-shadow: 0 10px 22px -8px rgb(0 95 171 / 0.7);
+    transform: translateY(-1px);
+  }
+
+  .header-menu > .menu-item--cta > a::before {
+    content: '';
+    width: 16px;
+    height: 16px;
+    background: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='5'/%3E%3Cpath d='M20 21a8 8 0 0 0-16 0'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  /* dodatki widoczne tylko w menu mobilnym */
+  .nav-extra {
+    display: none;
+  }
+
+  /* ---------- Mobile ---------- */
+  @media (width < 48rem) {
+    .site-header:has([data-nav='wrap'][data-open]) [data-burger='wrap'] {
+      @apply inline-flex;
+    }
+
+    .header-menu {
+      @apply max-h-[calc(100dvh-9rem)] overflow-y-auto pt-2 pb-4 text-[17px] font-semibold;
+    }
+
+    .header-menu > li {
+      border-bottom: 1px solid var(--color-line);
+    }
+
+    .header-menu > li > a {
+      padding-block: 0.85rem;
+    }
+
+    .header-menu > li:has(> .submenu-toggle) {
+      @apply grid grid-cols-[1fr_auto] items-center;
+    }
+
+    .header-menu .submenu-toggle {
+      @apply grid size-11 cursor-pointer place-items-center text-main;
+    }
+
+    .header-menu .submenu-toggle::before {
+      content: '';
+      @apply size-2.5 -translate-y-0.5 rotate-45 border-r-2 border-b-2;
+    }
+
+    .header-menu .submenu-toggle[aria-expanded='true']::before {
+      @apply translate-y-0.5 rotate-225;
+    }
+
+    .header-menu > li > .sub-menu {
+      @apply col-span-full pb-3 pl-4 text-base font-normal;
+    }
+
+    .header-menu .sub-menu .sub-menu {
+      @apply pl-3;
+    }
+
+    .header-menu > .menu-item--cta {
+      border-bottom: 0;
+      padding-top: 1rem;
+    }
+
+    .header-menu > .menu-item--cta > a {
+      justify-content: center;
+      width: 100%;
+    }
+
+    .nav-extra {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      padding: 1rem 0 1.5rem;
+      font-size: 0.875rem;
+      color: var(--color-muted);
+    }
+
+    .nav-extra .social a {
+      background: var(--color-mist);
+      color: var(--color-navy);
+    }
+
+    .site-header [data-nav='wrap'][data-open] {
+      display: grid;
+      grid-template-rows: 1fr;
+      opacity: 1;
+      transition:
+        grid-template-rows 220ms ease,
+        opacity 220ms ease;
+    }
+
+    .site-header [data-nav='wrap'][data-open='false'] {
+      grid-template-rows: 0fr;
+      opacity: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .site-header [data-nav='wrap'][data-open],
+      .site-header [data-burger='wrap'] span {
+        transition: none;
+      }
+    }
+  }
+
+  /* ---------- Desktop ---------- */
+  @media (width >= 48rem) {
+    .header-menu {
+      @apply flex items-center gap-1 font-body text-[15px] font-semibold lg:gap-2 lg:text-base;
+    }
+
+    .header-menu li {
+      @apply relative;
+    }
+
+    .header-menu > li {
+      @apply flex items-center;
+      align-self: stretch;
+    }
+
+    .header-menu > li > a {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.5rem 0.75rem;
+    }
+
+    @media (width >= 64rem) {
+      .header-menu > li > a { padding-inline: 1rem; }
+    }
+
+    /* strzałka przy pozycjach z podmenu */
+    .header-menu > .menu-item-has-children > a::after {
+      content: '';
+      width: 7px;
+      height: 7px;
+      margin-top: -3px;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      rotate: 45deg;
+      opacity: 0.55;
+    }
+
+    /* aktywna pozycja: krótka kreska w gradiencie marki */
+    .header-menu > li:not(.menu-item--cta) > a::before {
+      content: '';
+      position: absolute;
+      left: 0.75rem;
+      right: 0.75rem;
+      bottom: -2px;
+      height: 3px;
+      border-radius: 3px;
+      background: var(--gradient-brand);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 220ms ease;
+    }
+
+    @media (width >= 64rem) {
+      .header-menu > li:not(.menu-item--cta) > a::before { left: 1rem; right: 1rem; }
+    }
+
+    .header-menu > li:not(.menu-item--cta) > a[aria-current='page']::before,
+    .header-menu > .current-menu-item:not(.menu-item--cta) > a::before,
+    .header-menu > .current-menu-ancestor > a::before,
+    .header-menu > li:not(.menu-item--cta):hover > a::before {
+      transform: scaleX(1);
+    }
+
+    .header-menu > .menu-item--cta {
+      margin-left: 0.75rem;
+    }
+
+    /* podmenu – karta */
+    .header-menu > li > .sub-menu {
+      position: absolute;
+      top: calc(100% - 6px);
+      left: 0;
+      z-index: 10;
+      min-width: 15rem;
+      padding: 0.625rem;
+      border: 1px solid var(--color-line);
+      border-radius: 0.875rem 0.875rem 1.75rem 0.875rem;
+      background: #fff;
+      box-shadow: var(--shadow-lift);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--color-ink);
+      visibility: hidden;
+      opacity: 0;
+      translate: 0 6px;
+      transition: opacity 180ms ease-out, translate 180ms ease-out, visibility 180ms;
+    }
+
+    .header-menu .sub-menu li > :is(a, span) {
+      padding: 0.55rem 0.85rem;
+      border-radius: 0.5rem;
+      line-height: 1.3;
+    }
+
+    .header-menu .sub-menu a:hover,
+    .header-menu .sub-menu a:focus-visible {
+      background: var(--color-mist);
+    }
+
+    /* „Oferta”: dwie kolumny (Przeładunki | Towary) */
+    .header-menu > li > .sub-menu:has(.sub-menu) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(11rem, 1fr));
+      gap: 0.25rem 0.5rem;
+      min-width: 26rem;
+    }
+
+    .header-menu .sub-menu > .menu-item-has-children > a {
+      pointer-events: auto;
+    }
+
+    .header-menu .sub-menu > .menu-item-has-children > a:hover {
+      background: transparent;
+      color: var(--color-main);
+    }
+
+    .header-menu .sub-menu .sub-menu a {
+      padding-left: 0.85rem;
+    }
+
+    .header-menu .sub-menu .sub-menu a::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--color-line);
+      flex-shrink: 0;
+      transition: background-color 180ms ease-out;
+    }
+
+    .header-menu .sub-menu .sub-menu a:hover::before {
+      background: var(--color-accent);
+    }
+
+    .header-menu > .menu-item-has-children:not([data-dismissed]):is(:hover, :focus-within) > .sub-menu {
+      visibility: visible;
+      opacity: 1;
+      translate: 0 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .header-menu .sub-menu {
+        transition: none;
+      }
+    }
+  }
+}

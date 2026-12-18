@@ -1,0 +1,15 @@
+<svg id="Component_1_1" data-name="Component 1 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="37.6" height="35.893" viewBox="0 0 37.6 35.893">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_36" data-name="Rectangle 36" width="37.6" height="35.894" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_23" data-name="Group 23" clip-path="url(#clip-path)">
+    <path id="Path_43" data-name="Path 43" d="M2.323,1865.536H35.278a2.277,2.277,0,1,1,0,4.552H2.323a2.277,2.277,0,1,1,0-4.552" transform="translate(0 -1834.195)" fill="#fff" fill-rule="evenodd"/>
+    <path id="Path_44" data-name="Path 44" d="M1927.251,1512.384v5.971a2.323,2.323,0,0,1-4.645,0v-5.971a2.323,2.323,0,0,1,4.645,0" transform="translate(-1889.651 -1484.738)" fill="#fff" fill-rule="evenodd"/>
+    <path id="Path_45" data-name="Path 45" d="M4.645,1512.384v5.971a2.3,2.3,0,0,1-2.323,2.276A2.3,2.3,0,0,1,0,1518.355v-5.971a2.3,2.3,0,0,1,2.323-2.276,2.3,2.3,0,0,1,2.323,2.276" transform="translate(0 -1484.738)" fill="#fff" fill-rule="evenodd"/>
+    <path id="Path_46" data-name="Path 46" d="M961.3,23.089V2.272a2.323,2.323,0,0,1,4.645,0V23.089a2.323,2.323,0,0,1-4.645,0" transform="translate(-944.825 0.004)" fill="#fff" fill-rule="evenodd"/>
+    <path id="Path_47" data-name="Path 47" d="M961.983,724.858l8.978-8.8a2.357,2.357,0,0,1,3.285,0,2.246,2.246,0,0,1,0,3.219l-8.978,8.8a2.357,2.357,0,0,1-3.285,0,2.245,2.245,0,0,1,0-3.219" transform="translate(-944.825 -703.373)" fill="#fff" fill-rule="evenodd"/>
+    <path id="Path_48" data-name="Path 48" d="M450.524,724.858l-8.978-8.8a2.357,2.357,0,0,0-3.285,0,2.246,2.246,0,0,0,0,3.219l8.978,8.8a2.357,2.357,0,0,0,3.285,0,2.245,2.245,0,0,0,0-3.219" transform="translate(-430.081 -703.373)" fill="#fff" fill-rule="evenodd"/>
+  </g>
+</svg>

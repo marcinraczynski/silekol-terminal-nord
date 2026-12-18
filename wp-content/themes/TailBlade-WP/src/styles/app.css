@@ -1,0 +1,105 @@
+@import 'tailwindcss';
+@import './css/_fonts.css';
+@import './css/_header.css';
+@import './css/_footer.css';
+@import './css/_components.css';
+@import './css/_timeline.css';
+@import './css/_wysiwyg.css';
+@import './css/_text.css';
+
+/*
+ * Silekol Terminal Nord – design tokens (redesign 2026-12)
+ * Dotychczasowe tokeny (main, accent, muted, text-*) zostają bez zmian nazw,
+ * żeby nie rozjechać istniejących widoków Blade. Nowe tokeny są dopisane.
+ */
+@theme {
+  --font-body: 'Open Sans', sans-serif;
+
+  /* marka (z logo) */
+  --color-main: #005fab;          /* niebieski Silekol */
+  --color-accent: #00975f;        /* zielony Silekol */
+  --color-muted: #5b6b7c;         /* było #878787 – za jasne do tekstu */
+
+  /* morska paleta STN */
+  --color-navy: #0a2540;          /* tła ciemne, nagłówki */
+  --color-navy-900: #061a2e;
+  --color-sea: #00799b;           /* środek gradientu niebiesko-zielonego */
+  --color-ink: #1d2b3a;           /* tekst główny */
+  --color-mist: #f2f6f9;          /* jasne tło sekcji */
+  --color-line: #dde5ec;          /* obramowania */
+  --color-mint: #e6f4ee;          /* jasny zielony akcent */
+
+  --container-max-width: 1200px;
+  --text-3xl: 32px;
+  --text-sm: 16px;
+  --text-md: 18px;
+
+  --radius-card: 1rem;
+  --radius-signature: 3.5rem;     /* duży zaokrąglony róg z logo „S” */
+  --shadow-card: 0 1px 2px rgb(10 37 64 / 0.06), 0 8px 24px -8px rgb(10 37 64 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(10 37 64 / 0.06), 0 18px 40px -12px rgb(10 37 64 / 0.28);
+}
+
+:root {
+  --gradient-brand: linear-gradient(110deg, var(--color-main) 0%, var(--color-sea) 55%, var(--color-accent) 100%);
+  --gradient-deep: linear-gradient(135deg, var(--color-navy-900) 0%, #08345e 55%, #075a6b 100%);
+  --gradient-green: linear-gradient(125deg, #00804f 0%, var(--color-accent) 45%, #0a8f86 100%);
+  --header-h: 76px;
+}
+
+@utility container {
+  @apply px-4 mx-auto w-full xl:px-0 xl:max-w-[var(--container-max-width)];
+}
+
+/* jeden wspólny kontener dla nowych partiali (zamiast powtarzanego w-[calc(100%-2rem)] max-w-[1164px]) */
+@utility site-container {
+  width: calc(100% - 2.5rem);
+  max-width: var(--container-max-width);
+  margin-inline: auto;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+  }
+
+  body {
+    @apply font-body text-ink antialiased;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+@keyframes content-appear {
+  from { opacity: 0; }
+}
+
+@keyframes section-appear {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-barba='container'] {
+    animation: content-appear 350ms ease-out;
+  }
+
+  .section-revealed {
+    animation: section-appear 450ms ease-out;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .site :where(a[href], button:enabled) {
+      transition: opacity 200ms ease-out, color 200ms ease-out, background-color 200ms ease-out,
+        border-color 200ms ease-out, box-shadow 200ms ease-out, transform 200ms ease-out;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+/* Ścieżki względne do src/fonts (wcześniej zaszyty adres http://silekol.local/…/@/src/fonts – nie działał poza lokalnym WP). */
+@font-face { font-family: 'Open Sans'; src: url('../../fonts/OpenSans-Light.ttf') format('truetype'); font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Open Sans'; src: url('../../fonts/OpenSans-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Open Sans'; src: url('../../fonts/OpenSans-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Open Sans'; src: url('../../fonts/OpenSans-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Open Sans'; src: url('../../fonts/OpenSans-ExtraBold.ttf') format('truetype'); font-weight: 800; font-display: swap; }

@@ -1,0 +1,62 @@
+{
+  "src/fonts/OpenSans-Bold.ttf": {
+    "file": "assets/OpenSans-Bold-xlJa4yU9.ttf",
+    "src": "src/fonts/OpenSans-Bold.ttf"
+  },
+  "src/fonts/OpenSans-ExtraBold.ttf": {
+    "file": "assets/OpenSans-ExtraBold-bWPio7kX.ttf",
+    "src": "src/fonts/OpenSans-ExtraBold.ttf"
+  },
+  "src/fonts/OpenSans-Light.ttf": {
+    "file": "assets/OpenSans-Light-1n9Z4xxn.ttf",
+    "src": "src/fonts/OpenSans-Light.ttf"
+  },
+  "src/fonts/OpenSans-Regular.ttf": {
+    "file": "assets/OpenSans-Regular-BYL697sd.ttf",
+    "src": "src/fonts/OpenSans-Regular.ttf"
+  },
+  "src/fonts/OpenSans-SemiBold.ttf": {
+    "file": "assets/OpenSans-SemiBold-BEIULkAz.ttf",
+    "src": "src/fonts/OpenSans-SemiBold.ttf"
+  },
+  "src/img/download.svg": {
+    "file": "assets/download.svg",
+    "src": "src/img/download.svg"
+  },
+  "src/img/logo-mark-1.svg": {
+    "file": "assets/logo-mark-1.svg",
+    "src": "src/img/logo-mark-1.svg"
+  },
+  "src/img/logo-mark-2.svg": {
+    "file": "assets/logo-mark-1.svg",
+    "src": "src/img/logo-mark-1.svg"
+  },
+  "src/img/main-logo-white.svg": {
+    "file": "assets/main-logo-white.svg",
+    "src": "src/img/main-logo-white.svg"
+  },
+  "src/img/main-logo.svg": {
+    "file": "assets/main-logo.svg",
+    "src": "src/img/main-logo.svg"
+  },
+  "src/img/ship.svg": {
+    "file": "assets/ship.svg",
+    "src": "src/img/ship.svg"
+  },
+  "src/scripts/main.ts": {
+    "file": "assets/main-BpnDwTvT.js",
+    "name": "main",
+    "src": "src/scripts/main.ts",
+    "isEntry": true,
+    "css": [
+      "assets/main-D_4KWztO.css"
+    ],
+    "assets": [
+      "assets/OpenSans-Light-1n9Z4xxn.ttf",
+      "assets/OpenSans-Regular-BYL697sd.ttf",
+      "assets/OpenSans-SemiBold-BEIULkAz.ttf",
+      "assets/OpenSans-Bold-xlJa4yU9.ttf",
+      "assets/OpenSans-ExtraBold-bWPio7kX.ttf"
+    ]
+  }
+}

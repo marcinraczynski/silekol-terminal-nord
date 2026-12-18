@@ -1,0 +1,90 @@
+.wysiwyg-info p {
+  @apply text-sm;
+}
+
+@layer components {
+  .wysiwyg {
+    color: var(--color-ink);
+  }
+
+  .wysiwyg > * + * {
+    @apply mt-4;
+  }
+
+  .wysiwyg ul {
+    @apply list-none pl-0;
+  }
+
+  .wysiwyg ul > li {
+    position: relative;
+    padding-left: 1.5rem;
+  }
+
+  .wysiwyg ul > li + li {
+    @apply mt-2;
+  }
+
+  .wysiwyg ul > li::before {
+    content: '';
+    position: absolute;
+    left: 0.2rem;
+    top: 0.62em;
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: var(--color-accent);
+  }
+
+  .wysiwyg ol {
+    @apply list-decimal pl-6;
+  }
+
+  .wysiwyg a {
+    @apply underline underline-offset-2;
+    color: var(--color-main);
+  }
+
+  .wysiwyg p,
+  .wysiwyg li {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  @media (width >= 64rem) {
+    .wysiwyg p,
+    .wysiwyg li {
+      font-size: 1.0625rem;
+    }
+  }
+
+  .wysiwyg h2 {
+    font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-navy);
+  }
+
+  .wysiwyg h3 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-navy);
+  }
+
+  .wysiwyg > * + :is(h2, h3) {
+    @apply mt-10;
+  }
+
+  .wysiwyg > :is(h2, h3) + * {
+    @apply mt-3;
+  }
+
+  /* wersja na ciemnym / kolorowym tle */
+  .wysiwyg--light,
+  .wysiwyg--light :is(h2, h3) {
+    color: inherit;
+  }
+
+  .wysiwyg--light p {
+    color: rgb(255 255 255 / 0.85);
+  }
+}
