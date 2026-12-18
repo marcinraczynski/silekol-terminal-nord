@@ -35,7 +35,9 @@ Ostatnia aktualizacja: 18.12.2026
 - [ ] Dane od klienta: e-mail w domenie STN, telefon, NIP, linki social, PDF-y dokumentów, drugi film, wersje językowe
 
 ## Podgląd online
-- Repo `marcinraczynski/projects`, folder `silekol-terminal-nord/` (GitHub Pages z main): https://marcinraczynski.github.io/projects/silekol-terminal-nord/ – PR #68.
+- Osobne publiczne repo `marcinraczynski/silekol-terminal-nord` (GitHub Pages z main, katalog główny): https://marcinraczynski.github.io/silekol-terminal-nord/ (od 18.12.2026).
+- Kopia także w prywatnym repo `marcinraczynski/projects` (PR #68), ale tam Pages jest wyłączone, bo repo jest prywatne.
+- Prywatny artefakt Claude z prototypem: https://claude.ai/artifact/8rGCFNDyxvWBX4JNo6GW69 (bez mapy i YouTube).
 
 ## Jak odbudować prototyp
 `build/make.sh` (wymaga Pythona 3, Node + tailwindcss 4, lucide-static, simple-icons) – generuje `out/silekol` z oryginalnego eksportu i `zrodla-css`.
