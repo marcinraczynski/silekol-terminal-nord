@@ -41,7 +41,7 @@ def social(extra=''):
 
 # ---------------------------------------------------------------- dane
 ADDRESS = 'ul. Nad Odrą 72, 71-820 Szczecin'
-EMAIL = 'snop@andreas.szczecin.pl'
+EMAIL = 'snop@silekolnord.pl'
 PHONE = '+48 695 888 550'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=Nad+Odr%C4%85+72%2C+71-820+Szczecin'
 
@@ -332,7 +332,7 @@ def home():
 
 def firma():
     return 'flex', f'''
-{page_hero('O firmie', [('Firma', '/firma/'), ('O firmie', '')], eyebrow='Silekol Terminal Nord', lead='Nowoczesny terminal morski w północnej części Portu Szczecin, część Grupy Silekol.', bg=img('terminal-lotnicze'))}
+{page_hero('O firmie', [('Firma', '/firma/'), ('O firmie', '')], eyebrow='Silekol Terminal Nord', lead='Nowoczesny terminal morski w północnej części Portu Szczecin,<br class="max-md:hidden"> część Grupy Silekol.', bg=img('terminal-lotnicze'))}
 <section class="section">
  <div class="site-container grid gap-10 lg:grid-cols-2 lg:gap-16">
   <div class="grid content-start gap-6">
@@ -392,7 +392,7 @@ def historia():
         item('1992', 'Powstanie spółki Andreas', [
             'W 1992 roku powstała spółka Andreas, która rozpoczęła działalność na terenie portu w Szczecinie. Firma specjalizowała się w usługach elewatorowych oraz przeładunku i magazynowaniu zbóż i pasz. Wykorzystywała nabrzeże Snop oraz istniejącą infrastrukturę portową, rozwijając działalność w oparciu o transport morski, kolejowy i samochodowy.',
             'W późniejszym okresie kompleks obejmował elewator o pojemności 6000 ton, cztery silosy o łącznej pojemności 16 000 ton oraz magazyn płaski mieszczący 6000 ton. Łączna pojemność magazynowa wynosiła zatem około 28 000 ton. Infrastruktura umożliwiała równoczesną obsługę różnych rodzajów transportu.'],
-            img('historia-andreas', 960), 'Terminal przed modernizacją: elewator, silosy i magazyn płaski'),
+            img('historia-terminal', 960), 'Terminal przed modernizacją: elewator, silosy i magazyn płaski'),
         item('2024–2025', 'Przejęcie i przebudowa terminala', [
             'W 2024 roku terminal Andreas wszedł w nowy etap rozwoju. 22 października 2024 roku 100% udziałów spółki Andreas przejęła Szczecińska Baza Magazynowa, powiązana z Grupą Silekol. Nowy właściciel zapowiedział szeroko zakrojoną modernizację infrastruktury i zwiększenie możliwości przeładunkowych.',
             'W 2025 roku rozpoczęto rozbiórkę starego, przedwojennego elewatora oraz istniejących silosów. Był to symboliczny moment w historii obiektu: po około dziewięciu dekadach z krajobrazu tej części Szczecina znikała konstrukcja przypominająca o przedwojennych początkach portowej działalności zbożowej. Nie oznaczało to jednak zakończenia funkcjonowania terminala, lecz przygotowanie terenu pod nową infrastrukturę.']),
@@ -659,6 +659,17 @@ for s, t, *_ in PRZELADUNKI + [(a, b, c) for a, b, c, _ in TOWARY]:
 PREVIEW_JS = ('<script>document.addEventListener("DOMContentLoaded",function(){'
               'document.querySelectorAll("a[href]").forEach(function(a){a.setAttribute("data-barba-prevent","")})});</script>')
 
+# typografia: jednoliterowe spójniki i przyimki (a, i, o, u, w, z) nie zostają na końcu wiersza
+SKIP = re.compile(r'(<script\b.*?</script>|<style\b.*?</style>|<[^>]+>)', re.S)
+ORPHAN = re.compile(r'(?<![\w&;])([aiouwzAIOUWZ]) (?=\S)')
+
+def typo(doc):
+    head, sep, body = doc.partition('<body')
+    parts = SKIP.split(body)
+    for i in range(0, len(parts), 2):
+        parts[i] = ORPHAN.sub(lambda m: m.group(1) + '&nbsp;', parts[i])
+    return head + sep + ''.join(parts)
+
 def relativize(doc, depth):
     pre = '../' * depth
     def fix(path):
@@ -711,7 +722,7 @@ def build_page(slug):
     depth = 1 if slug else 0
     out = f'{OUT}/{slug}/index.html' if slug else f'{OUT}/index.html'
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    open(out, 'w').write(relativize(doc, depth))
+    open(out, 'w').write(relativize(typo(doc), depth))
 
 if __name__ == '__main__':
     for slug in PAGES:

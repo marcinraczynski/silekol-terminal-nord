@@ -18,6 +18,15 @@
   }
 
 
+  /* łamanie: nagłówki równymi wierszami, akapity bez pojedynczych słów w ostatniej linii */
+  :is(h1, h2, h3, h4, .h-display, .h-page, .h-section, .h-card) {
+    text-wrap: balance;
+  }
+
+  :is(p, li, dd, figcaption) {
+    text-wrap: pretty;
+  }
+
   .h-display {
     font-size: clamp(2.25rem, 1.4rem + 3.4vw, 4rem);
     font-weight: 800;

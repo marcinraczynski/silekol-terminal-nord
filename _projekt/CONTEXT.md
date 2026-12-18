@@ -21,7 +21,7 @@ Ostatnia aktualizacja: 18.12.2026
 - Skala nagłówków: `h-display` (hero), `h-page` (H1 podstron), `h-section` (H2), `h-card` (H3) + `eyebrow` (zielone wersaliki, BEZ kreski – Marcin: kreski kojarzą się z AI). Unikamy myślników (–) w nagłówkach i własnych tekstach.
 - Hero strony głównej: oryginalna panorama terminalu (silekol-design-terminal-panorama.jpg) – klient ją lubi.
 - Ikony social w top barze i stopce to placeholdery (`#`): LinkedIn, Instagram, YouTube. Facebooka klient nie ma (usunięty 18.12).
-- Telefon: +48 695 888 550 (top bar, stopka, Kontakt). Domena „andreas.szczecin.pl” ma zniknąć wszędzie – czekamy na nową domenę od Marcina.
+- Telefon: +48 695 888 550 (top bar, stopka, Kontakt). Domena: silekolnord.pl (e-mail snop@silekolnord.pl). Stara domena andreas.szczecin.pl nie występuje nigdzie.
 - Hero strony głównej od tabletu: wysokość = okno minus header i wystająca część pasa liczb, żeby liczby były widoczne bez przewijania.
 - Zdjęcia przy sekcjach wyrównane do górnej krawędzi H2 (nie eyebrow): Home „O terminalu”, tabela rat w Infrastrukturze. Firma: zdjęcie na wysokość kolumny tekstu, kadr przycinany od góry.
 - Infrastruktura, Nabrzeże: wiersz 1 = nagłówek + opis | zdjęcie, wiersz 2 = dwa boksy Snop N / Snop S.
@@ -29,6 +29,7 @@ Ostatnia aktualizacja: 18.12.2026
 - Header: granatowy top bar (adres, telefon, e-mail, Dokumenty, Grupa Silekol, social LinkedIn/IG/YT), menu 84 px, aktywna pozycja podkreślona gradientem, „Panel Klienta” jako przycisk (`menu-item--cta`), podmenu Oferta w 2 kolumnach.
 - Logika: każda usługa/towar ma własną podstronę z H1 = nazwa i okruszkami. Układ od 1280 px: 3 kolumny (menu podstron | opis | „Zapytaj o ofertę”), 1024–1279 px: menu i zapytanie w lewej kolumnie, telefon: opis, zapytanie, menu. Home i menu linkują do `/oferta/#przeladunki` i `/oferta/#towary`.
 - Historia: pionowa oś czasu (linia po lewej, daty po lewej od linii na desktopie), finał 2026 = zielona karta wyrównana do lewej, linia kończy się na jej kropce.
+- Typografia: jednoliterowe spójniki/przyimki (a, i, o, u, w, z) sklejane z następnym słowem (&nbsp;, funkcja typo() w build.py – w WP do zrobienia filtrem lub ręcznie w ACF), nagłówki `text-wrap: balance`, akapity `text-wrap: pretty`.
 - Stopka: pas CTA (oprócz Kontaktu) + 4 kolumny + dolny pasek. Adres w stopce w 3 liniach (nazwa / ulica / kod i miasto).
 - Prototyp: przejścia Barba wyłączone (względne linki psuły się po podmianie kontenera); w WordPressie zostają.
 
@@ -39,7 +40,7 @@ Ostatnia aktualizacja: 18.12.2026
 - [ ] Akceptacja Marcina / klienta
 - [ ] Przeniesienie do Blade przez deva (WDROZENIE-DEV.md)
 - [x] Poprawki Marcina z 18.12 (runda 1)
-- [ ] Nowa domena (e-mail) od Marcina
+- [x] Nowa domena silekolnord.pl
 - [ ] Dane od klienta: e-mail w domenie STN, NIP, linki social, PDF-y dokumentów, drugi film, wersje językowe
 
 ## Podgląd online

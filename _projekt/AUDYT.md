@@ -37,7 +37,7 @@ Data: 18.12.2026 · Materiał: paczka deva (eksport Simply Static z WordPressa, 
 
 ### Treści i dane do uzupełnienia (nie jest to zadanie designu – lista dla koordynatora)
 - **Kontakt: nagłówek „Andreas Sp. z o.o.”** – zmienione na „Silekol Terminal Nord”. Proszę potwierdzić pełną nazwę spółki i NIP (w docx: „pełny adres z NIP”, „e-faktura”).
-- **E-mail snop@andreas.szczecin.pl** – domena Andreas. Zostawiony, bo to jedyny podany adres; warto przygotować adres w domenie Silekol Terminal Nord (np. biuro@/handel@).
+- **E-mail** – zmieniony na snop@silekolnord.pl (nowa domena silekolnord.pl, 18.12.2026). Warto potwierdzić u klienta, czy skrzynka snop@ istnieje.
 - **Telefon 0000 000 0000** – placeholder w stopce.
 - **Linki social media** – ikony są, adresy to `#` (do podania przez klienta).
 - **Oba filmy** w Materiałach promocyjnych mają ten sam link YouTube.
