@@ -388,6 +388,14 @@
       min-width: 26rem;
     }
 
+    /* na węższych ekranach dwukolumnowe podmenu nie może wyjść poza okno */
+    @media (width < 90rem) {
+      .header-menu > li > .sub-menu:has(.sub-menu) {
+        left: auto;
+        right: -8rem;
+      }
+    }
+
     .header-menu .sub-menu > .menu-item-has-children > a {
       pointer-events: auto;
     }

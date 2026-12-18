@@ -33,7 +33,7 @@ SI['li'] = ('M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0
             '24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z')
 
 def social(extra=''):
-    items = [('li', 'LinkedIn'), ('fb', 'Facebook'), ('ig', 'Instagram'), ('yt', 'YouTube')]
+    items = [('li', 'LinkedIn'), ('ig', 'Instagram'), ('yt', 'YouTube')]
     lis = ''.join(
         f'<li><a href="#" aria-label="Silekol Terminal Nord w serwisie {n}" target="_blank" rel="noopener">'
         f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{SI[k]}"/></svg></a></li>' for k, n in items)
@@ -42,7 +42,7 @@ def social(extra=''):
 # ---------------------------------------------------------------- dane
 ADDRESS = 'ul. Nad Odrą 72, 71-820 Szczecin'
 EMAIL = 'snop@andreas.szczecin.pl'
-PHONE = '0000 000 0000'
+PHONE = '+48 695 888 550'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=Nad+Odr%C4%85+72%2C+71-820+Szczecin'
 
 PRZELADUNKI = [
@@ -77,6 +77,7 @@ def header(active):
   <div class="site-container topbar__inner">
    <ul class="topbar__list">
     <li><a href="{MAPS}" target="_blank" rel="noopener">{icon('map-pin')}{ADDRESS}</a></li>
+    <li><a href="tel:{PHONE.replace(' ', '')}">{icon('phone')}{PHONE}</a></li>
     <li class="topbar__hide-md"><a href="mailto:{EMAIL}">{icon('mail')}{EMAIL}</a></li>
    </ul>
    <div class="topbar__right">
@@ -179,7 +180,7 @@ def footer(cta=True):
   <div>
    <h2 class="footer-title">Kontakt</h2>
    <address class="footer-contact">
-    <a href="{MAPS}" target="_blank" rel="noopener">{icon('map-pin')}<span>Silekol Terminal Nord<br>{ADDRESS}</span></a>
+    <a href="{MAPS}" target="_blank" rel="noopener">{icon('map-pin')}<span>Silekol Terminal Nord<br>{ADDRESS.replace(', ', '<br>')}</span></a>
     <a href="tel:{PHONE.replace(' ', '')}">{icon('phone')}<span>{PHONE}</span></a>
     <a href="mailto:{EMAIL}">{icon('mail')}<span class="break-all">{EMAIL}</span></a>
    </address>
@@ -313,10 +314,10 @@ def home():
 </section>
 
 <section class="section section--mist" aria-labelledby="terminal-title">
- <div class="site-container grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-  <div class="media-frame aspect-[4/3]"><img src="{img('nabrzeze-dzwig', 960)}" alt="Dźwig przeładunkowy na nabrzeżu SNOP" loading="lazy" width="960" height="720"></div>
-  <div class="grid gap-6">
-   <p class="eyebrow">O terminalu</p>
+ <div class="site-container grid gap-x-16 gap-y-6 lg:grid-cols-2">
+  <p class="eyebrow max-lg:order-2 lg:col-start-2 lg:row-start-1">O terminalu</p>
+  <div class="media-frame aspect-[4/3] self-start max-lg:order-1 max-lg:mb-4 lg:col-start-1 lg:row-start-2"><img src="{img('nabrzeze-dzwig', 960)}" alt="Dźwig przeładunkowy na nabrzeżu SNOP" loading="lazy" width="960" height="720"></div>
+  <div class="grid content-start gap-6 max-lg:order-3 lg:col-start-2 lg:row-start-2">
    <h2 id="terminal-title" class="h-section">Nowoczesny partner logistyczny nad Odrą</h2>
    <p class="lead">Obiekt powstał w wyniku gruntownej modernizacji dawnego terminalu przy ul. Nad Odrą 72 i został otwarty w maju 2026 roku. Stawiamy na niezawodność, wysoką jakość usług i elastyczność operacyjną.</p>
    <ul class="feature-list">
@@ -333,15 +334,15 @@ def firma():
     return 'flex', f'''
 {page_hero('O firmie', [('Firma', '/firma/'), ('O firmie', '')], eyebrow='Silekol Terminal Nord', lead='Nowoczesny terminal morski w północnej części Portu Szczecin, część Grupy Silekol.', bg=img('terminal-lotnicze'))}
 <section class="section">
- <div class="site-container grid gap-10 lg:grid-cols-2 lg:gap-16 lg:items-center">
-  <div class="grid gap-6">
+ <div class="site-container grid gap-10 lg:grid-cols-2 lg:gap-16">
+  <div class="grid content-start gap-6">
    <p class="eyebrow">O nas</p>
    <h2 class="h-section">Nowoczesny terminal morski w Porcie Szczecin</h2>
    <p class="lead">Silekol Terminal Nord (STN) to nowoczesny terminal morski zlokalizowany w północnej części Portu Szczecin. Obiekt powstał w wyniku gruntownej modernizacji dawnego terminalu i został oficjalnie otwarty w maju 2026 roku po inwestycji wartej 120 milionów złotych. Terminal jest częścią Grupy Silekol.</p>
    <div class="wysiwyg"><p>Nowa infrastruktura obejmuje nowy magazyn materiałów sypkich, silosy zbożowe, trzy nowoczesne zbiorniki na produkty płynne oraz zmodernizowane bocznice kolejowe. Terminal może obsługiwać zboża, pasze, nawozy, minerały, biomasę, metanol i inne produkty przemysłowe. Jego deklarowana zdolność przeładunkowa przekracza milion ton rocznie.</p>
 <p>Silekol Terminal Nord konsekwentnie buduje swoją pozycję nowoczesnego partnera logistycznego, stawiającego na niezawodność, wysoką jakość usług oraz operacyjną elastyczność.</p></div>
   </div>
-  <div class="media-frame aspect-[4/5] lg:aspect-[4/5]"><img src="{img('zbiorniki', 960)}" alt="Zbiorniki na towary płynne z logo Silekol Terminal Nord" loading="lazy" width="960" height="720"></div>
+  <div class="media-frame aspect-[4/3] lg:relative lg:aspect-auto lg:min-h-full"><img class="lg:absolute lg:inset-0 lg:object-bottom" src="{img('zbiorniki', 960)}" alt="Zbiorniki na towary płynne z logo Silekol Terminal Nord" loading="lazy" width="960" height="720"></div>
  </div>
  <div class="site-container mt-14 lg:mt-20">{stats()}</div>
 </section>
@@ -439,13 +440,15 @@ def infrastruktura():
  </div>
 </section>
 <section class="section page-hero !py-[clamp(3.5rem,7vw,6rem)]" id="nabrzeze">
- <div class="site-container grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14">
+ <div class="site-container grid gap-10 lg:gap-14">
+ <div class="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
   <div class="grid content-start gap-6">
    <p class="eyebrow eyebrow--light">Nabrzeże SNOP</p>
    <h2 class="h-section !text-white">Nabrzeże</h2>
    <div class="wysiwyg wysiwyg--light"><p>Istotnym elementem rozwoju Silekol Terminal Nord jest modernizacja infrastruktury nabrzeżowej oraz zaplecza sprzętowego. Zrealizowane prace pozwoliły podnieść standard techniczny obiektu i stworzyć warunki do sprawniejszej organizacji operacji portowych. Infrastruktura nabrzeża SNOP, obejmującego część północną i południową, stanowi podstawę obsługi transportu morskiego.</p></div>
-   <div class="media-frame aspect-[16/10]"><img src="{img('nabrzeze-dzwig', 960)}" alt="Nabrzeże SNOP z dźwigiem przeładunkowym" loading="lazy" width="960" height="720"></div>
   </div>
+  <div class="media-frame aspect-[16/10]"><img src="{img('nabrzeze-dzwig', 960)}" alt="Nabrzeże SNOP z dźwigiem przeładunkowym" loading="lazy" width="960" height="720"></div>
+ </div>
   <div>
    <div class="spec-grid">{cards}</div>
    <p class="footnotes">* Możliwość uzyskania zgody na większe jednostki.<br>** Możliwość uzyskania zgody na większe jednostki.</p>
@@ -466,14 +469,14 @@ def infrastruktura():
  </div>
 </section>
 <section class="section section--mist" id="wydajnosc">
- <div class="site-container grid gap-10 lg:grid-cols-2 lg:gap-16 lg:items-start">
-  <div class="grid gap-6 lg:sticky lg:top-32">
-   <p class="eyebrow">Urządzenia i wydajność</p>
+ <div class="site-container grid gap-x-16 gap-y-6 lg:grid-cols-2 lg:items-start">
+  <p class="eyebrow lg:col-start-1 lg:row-start-1">Urządzenia i wydajność</p>
+  <div class="grid gap-6 lg:col-start-1 lg:row-start-2">
    <h2 class="h-section">Urządzenia przeładunkowe i wydajność</h2>
    <div class="wysiwyg"><p>Na wyposażeniu terminala są dźwigi elektryczne, ładowarki kołowe, wózki widłowe, a wśród sprzętów różne chwytaki do przeładunku materiałów sypkich o różnych pojemnościach czy towarów zworkowanych, zawiesia transportowe czy też węże do wyładunku towarów płynnych. Silekol Terminal Nord rozwija model pracy skoncentrowany na wydajności, terminowości i optymalnym wykorzystaniu infrastruktury.</p></div>
    <div class="media-frame aspect-[16/10]"><img src="{img('chwytak-uslugi', 960)}" alt="Chwytak do przeładunku materiałów sypkich" loading="lazy" width="960" height="720"></div>
   </div>
-  <div class="table-card">
+  <div class="table-card max-lg:mt-4 lg:col-start-2 lg:row-start-2">
    <table class="data-table">
     <caption>Raty operacyjne</caption>
     <tbody>{rows}</tbody>
@@ -504,8 +507,8 @@ def materialy():
 <p>Współpraca ze środowiskiem sportowym jest dla nas ważnym elementem odpowiedzialnego uczestnictwa w życiu Pomorza Zachodniego. Wierzymy, że sport ma moc łączenia ludzi, inspirowania kolejnych pokoleń i wzmacniania lokalnej dumy.</p></div>
   </div>
   <div class="sponsor-logos">
-   <div class="sponsor-logo"><img src="/wp-content/uploads/2026/11/silekol-design-pogon-szczecin.png" alt="Pogoń Szczecin" loading="lazy" width="70" height="97"></div>
-   <div class="sponsor-logo"><img src="/wp-content/uploads/2026/11/silekol-design-chemik-police.png" alt="Chemik Police" loading="lazy" width="121" height="111"></div>
+   <div class="sponsor-logo"><img src="/wp-content/uploads/2026/11/silekol-design-pogon-szczecin.png" alt="Pogoń Szczecin" loading="lazy" width="108" height="150"></div>
+   <div class="sponsor-logo"><img src="/wp-content/uploads/2026/11/silekol-design-chemik-police.png" alt="Chemik Police" loading="lazy" width="164" height="150"></div>
   </div>
  </div>
 </section>'''
@@ -563,17 +566,19 @@ def detail(slug):
 {page_hero(title, [('Oferta', '/oferta/'), (group, anchor), (title, '')], eyebrow=group, lead=lead, product=(img(PRODUCT_IMG[slug], 960), title))}
 <section class="section">
  <div class="site-container detail-layout">
-  <article class="min-w-0">
+  <aside class="detail-layout__nav" aria-label="{group} – nawigacja">
+   <nav class="side-nav" aria-label="{group}">
+    <p class="side-nav__title">{group}</p>
+    <ul>{nav}</ul>
+    <a class="link-arrow mt-4 px-3.5 text-sm whitespace-nowrap" href="{other_href}">Zobacz też: {other}{ARROW()}</a>
+   </nav>
+  </aside>
+  <article class="detail-layout__main min-w-0">
    <div class="wysiwyg post-details">{rest}</div>
    {situ}
    {callout}
   </article>
-  <aside class="detail-layout__aside" aria-label="{group} – nawigacja">
-   <nav class="side-nav" aria-label="{group}">
-    <p class="side-nav__title">{group}</p>
-    <ul>{nav}</ul>
-    <a class="link-arrow mt-4 px-3.5 text-sm" href="{other_href}">Zobacz też: {other}{ARROW()}</a>
-   </nav>
+  <aside class="detail-layout__aside" aria-label="Zapytaj o ofertę">
    <div class="contact-card">
     <p class="contact-card__title">Zapytaj o ofertę</p>
     <p class="text-sm">Przygotujemy rozwiązanie dopasowane do rodzaju ładunku, wolumenu i terminów.</p>
@@ -595,6 +600,7 @@ def kontakt():
    <div class="grid gap-2"><p class="eyebrow">Dane kontaktowe</p><h2 class="h-card text-2xl">Silekol Terminal Nord</h2></div>
    <address class="footer-contact">
     <div>{icon('map-pin')}<span><strong>Adres</strong>{ADDRESS}</span></div>
+    <div>{icon('phone')}<span><strong>Telefon</strong><a href="tel:{PHONE.replace(' ', '')}">{PHONE}</a></span></div>
     <div>{icon('mail')}<span><strong>E-mail</strong><a class="break-all" href="mailto:{EMAIL}">{EMAIL}</a></span></div>
    </address>
    <div class="flex flex-wrap gap-3">
