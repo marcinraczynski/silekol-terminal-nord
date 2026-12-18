@@ -33,7 +33,7 @@ SI['li'] = ('M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0
             '24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z')
 
 def social(extra=''):
-    items = [('li', 'LinkedIn'), ('ig', 'Instagram'), ('yt', 'YouTube')]
+    items = [('li', 'LinkedIn'), ('fb', 'Facebook'), ('yt', 'YouTube')]
     lis = ''.join(
         f'<li><a href="#" aria-label="Silekol Terminal Nord w serwisie {n}" target="_blank" rel="noopener">'
         f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{SI[k]}"/></svg></a></li>' for k, n in items)
