@@ -89,3 +89,4 @@ Pomocnicze: `section`, `section--mist`, `section-head(--row)`, `h-section`, `h-c
 - Dokumenty do pobrania: 8 pozycji, nazwy i kolejność jak w prototypie; pliki w `uploads/2026/12/dokumenty/`. Pozycja bez pliku (Regulamin Pracy Bocznicy) to `<div class="doc-item">` z opisem „Dokument w przygotowaniu”, bez linku.
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron-1920.jpg` (kadr 4:5, `object-position: 53% 50%`).
 - Zmienione pliki: `css/_header.css` (ikona przycisku), `css/_components.css` (`a.doc-item:hover`), nagłówek, stopka, `dokumenty-do-pobrania`.
+- Google Analytics: osobna instrukcja `ANALYTICS-DEV.md` (kontener `GTM-N6GLKXVD` i baner zgód, tylko na silekolnord.pl). Prototyp nie ma ani kodu, ani banera.

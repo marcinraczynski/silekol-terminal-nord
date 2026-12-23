@@ -63,3 +63,8 @@ Ostatnia aktualizacja: 18.12.2026
 - Do dosłania: aktualny regulamin (decyzja Marcina), linki do filmów (drugi to duplikat), adres LinkedIn.
 - Dane rejestrowe spółki (z dokumentów klienta): NIP 8510207856, REGON 810549800, KRS 0000109273. Na stronie ich jeszcze nie ma.
 - Na sam koniec: precyzyjna wiadomość dla deva ze wszystkimi zmianami (po linkach do filmów i LinkedIna oraz odpowiedzi o wydajności). Lista zmian zbierana w WDROZENIE-DEV.md, sekcja 23.12.
+
+## Google Analytics (23.12.2026)
+- Konto GA4 „Silekol Terminal Nord”, usługa silekolnord.pl, na nowym koncie Google „Silekol”. GA4: `G-G61W9R1YWP`, kontener GTM: `GTM-N6GLKXVD` (na stronie wstawiamy tylko kontener).
+- Ustawienia: Polska, zł, dane przez 14 miesięcy, udostępnianie danych Google wyłączone, kluczowe zdarzenia `klik_telefon` i `klik_email`.
+- Instrukcja dla deva: `analytics/ANALYTICS-DEV.md`. Do zrobienia przez deva: kod i baner zgód. Polityka prywatności nie wymienia Google Analytics.
