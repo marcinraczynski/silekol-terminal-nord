@@ -619,7 +619,8 @@ def dokumenty():
             ('Certyfikat ISO 9001', 'certyfikat-iso-9001', '0,3 MB'),
             ('Ogólne Zasady Przeładunku i Składowania (OWS)', 'ogolne-zasady-przeladunku-i-skladowania', '0,4 MB'),
             ('Regulamin Pracy Bocznicy', None, ''),
-            ('Taryfa Opłat Portowych', 'taryfa-oplat-portowych', '0,3 MB')]
+            ('Taryfa Opłat Portowych', 'taryfa-oplat-portowych', '0,3 MB'),
+            ('Informacja dla społeczeństwa', 'informacja-dla-spoleczenstwa', '0,4 MB')]
     def item(t, f, size):
         if not f:
             return f'''<li><div class="doc-item">

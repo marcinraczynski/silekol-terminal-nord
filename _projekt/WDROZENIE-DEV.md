@@ -86,6 +86,6 @@ Pomocnicze: `section`, `section--mist`, `section-head(--row)`, `h-section`, `h-c
 ## Zmiany 23.12.2026 (feedback klienta)
 - Menu: Firma, Oferta, Dokumenty, Kontakt (przycisk). „Panel Klienta” znika z menu i stopki.
 - Social: tylko LinkedIn.
-- Dokumenty do pobrania: 7 pozycji, nazwy i kolejność jak w prototypie; pliki w `uploads/2026/12/dokumenty/`. Pozycja bez pliku (Regulamin Pracy Bocznicy) to `<div class="doc-item">` z opisem „Dokument w przygotowaniu”, bez linku.
+- Dokumenty do pobrania: 8 pozycji, nazwy i kolejność jak w prototypie; pliki w `uploads/2026/12/dokumenty/`. Pozycja bez pliku (Regulamin Pracy Bocznicy) to `<div class="doc-item">` z opisem „Dokument w przygotowaniu”, bez linku.
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron-1920.jpg` (kadr 4:5, `object-position: 53% 50%`).
 - Zmienione pliki: `css/_header.css` (ikona przycisku), `css/_components.css` (`a.doc-item:hover`), nagłówek, stopka, `dokumenty-do-pobrania`.
