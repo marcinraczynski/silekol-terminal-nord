@@ -613,13 +613,13 @@ def kontakt():
 </section>'''
 
 def dokumenty():
-    # lista i kolejność od klienta (23.12.2026); None = brak pliku do publikacji (regulamin: stara nazwa spółki)
+    # lista i kolejność od klienta (23.12.2026); None = brak pliku. Regulamin ma usunięty prywatny e-mail doradcy (str. 32)
     docs = [('Terminal Information Booklet', 'terminal-information-booklet', '1,4 MB'),
             ('Certyfikat GMP+', 'certyfikat-gmp', '0,3 MB'),
             ('Certyfikat GMP+ GMO', 'certyfikat-gmp-gmo', '0,3 MB'),
             ('Certyfikat ISO 9001', 'certyfikat-iso-9001', '0,3 MB'),
             ('Ogólne Zasady Przeładunku i Składowania (OWS)', 'ogolne-zasady-przeladunku-i-skladowania', '0,4 MB'),
-            ('Regulamin Pracy Bocznicy', None, ''),
+            ('Regulamin Pracy Bocznicy', 'regulamin-pracy-bocznicy', '0,9 MB'),
             ('Taryfa Opłat Portowych', 'taryfa-oplat-portowych', '0,3 MB'),
             ('Informacja dla społeczeństwa', 'informacja-dla-spoleczenstwa', '0,4 MB')]
     def item(t, f, size):

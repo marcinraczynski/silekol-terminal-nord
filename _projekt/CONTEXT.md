@@ -54,15 +54,15 @@ Ostatnia aktualizacja: 18.12.2026
 
 ## Feedback klienta 23.12.2026
 - Wygląd zaakceptowany („bardzo ładnie, bardziej profesjonalny”).
-- Dokumenty (folder `update/silekol/` na Macu): podpięte 7 PDF-ów w `uploads/2026/12/dokumenty/` (Terminal Information Booklet, GMP+, GMP+ GMO, ISO 9001, OWS, Taryfa, Informacja dla społeczeństwa). GMP to dwa osobne certyfikaty, więc na liście jest 8 pozycji.
-- „Dokument w przygotowaniu”: Regulamin Pracy Bocznicy (wersja na „Andreas” sp. z o.o., bez podpisów, z prywatnym e-mailem doradcy) – czeka na klienta.
+- Dokumenty (folder `update/silekol/` na Macu): podpięte wszystkie 8 PDF-ów w `uploads/2026/12/dokumenty/` (Terminal Information Booklet, GMP+, GMP+ GMO, ISO 9001, OWS, Regulamin Pracy Bocznicy, Taryfa, Informacja dla społeczeństwa). GMP to dwa osobne certyfikaty, więc na liście jest 8 pozycji.
+- Regulamin Pracy Bocznicy: opublikowana wersja ma trwale usunięty prywatny e-mail doradcy (str. 32) i autora z metadanych; oryginał w `update/silekol/` bez zmian.
 - ISO (na ANDREAS), Taryfa i OWS (stary e-mail) zostają bez zmian, decyzja Marcina 23.12. Klient dośle kolejne dokumenty; na stronie ma być to, co przysyła.
 - Wydajność przeładunku: klient potwierdził, że liczby na stronie i w OWS zostają bez zmian.
 - Filmy: kanał https://www.youtube.com/@SilekolTerminalNord. Kronika TVP3 osadzona (`A4fMtQcRlaQ`). Film promocyjny nadal ze starego adresu (`l-KLoPVtl44`), nowy po publikacji z poprawionymi napisami.
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron` (dron 2.10.2026) z trawą uzupełnioną skryptem `foto/trawa.py` i korektą preset 5.
-- Do dosłania: aktualny regulamin (decyzja Marcina), nowy link do filmu promocyjnego.
+- Do dosłania: nowy link do filmu promocyjnego.
 - Dane rejestrowe spółki (z dokumentów klienta): NIP 8510207856, REGON 810549800, KRS 0000109273. Na stronie ich jeszcze nie ma.
-- Paczka dla deva: `Silekol-Terminal-Nord_paczka-dev_2026-12-23.zip` (zastępuje v3), zmiany opisane w `README.md`. Brakuje w niej linku do nowego filmu promocyjnego i decyzji o regulaminie bocznicy.
+- Paczka dla deva: `Silekol-Terminal-Nord_paczka-dev_2026-12-23_v2.zip` (zastępuje v3), zmiany opisane w `README.md`. Brakuje w niej tylko linku do nowego filmu promocyjnego.
 
 ## Google Analytics (23.12.2026)
 - Konto GA4 „Silekol Terminal Nord”, usługa silekolnord.pl, na nowym koncie Google „Silekol”. GA4: `G-G61W9R1YWP`, kontener GTM: `GTM-N6GLKXVD` (na stronie wstawiamy tylko kontener).

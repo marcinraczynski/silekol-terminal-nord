@@ -49,12 +49,12 @@ Pliki są w `do-wgrania/wp-content/uploads/2026/12/dokumenty/`. Kolejność i na
 | 3 | Certyfikat GMP+ GMO | `certyfikat-gmp-gmo.pdf` |
 | 4 | Certyfikat ISO 9001 | `certyfikat-iso-9001.pdf` |
 | 5 | Ogólne Zasady Przeładunku i Składowania (OWS) | `ogolne-zasady-przeladunku-i-skladowania.pdf` |
-| 6 | Regulamin Pracy Bocznicy | **pliku jeszcze nie ma** |
+| 6 | Regulamin Pracy Bocznicy | `regulamin-pracy-bocznicy.pdf` |
 | 7 | Taryfa Opłat Portowych | `taryfa-oplat-portowych.pdf` |
 | 8 | Informacja dla społeczeństwa | `informacja-dla-spoleczenstwa.pdf` |
 
 - Te pozycje zastępują całą dotychczasową listę i linki do `blank.pdf`.
-- Pozycja bez pliku to `<div class="doc-item">` zamiast `<a>`, z opisem „Dokument w przygotowaniu” i bez ikony pobierania.
+- Regulamin wgraj z tej paczki, a nie z maila od klienta. W tej wersji na str. 32 usunięty jest prywatny adres e-mail.
 - Pod nazwą jest typ i rozmiar, np. „PDF, 1,4 MB”.
 - Lead pod tytułem strony: „Certyfikaty, regulaminy, taryfa opłat i informacje o terminalu.”
 
@@ -92,7 +92,7 @@ Cała instrukcja jest w `ANALYTICS-DEV.md`. Najważniejsze:
 
 Od poprzedniej paczki zmieniły się dwa pliki w `zrodla-css/css/`:
 - `_header.css`: ikona w przycisku menu (koperta zamiast osoby),
-- `_components.css`: `.doc-item:hover` → `a.doc-item:hover`, żeby pozycja bez pliku nie reagowała na kursor.
+- `_components.css`: `.doc-item:hover` → `a.doc-item:hover`, żeby efekt po najechaniu miały tylko pozycje z linkiem.
 
 ## Wgrywanie plików
 
@@ -104,5 +104,4 @@ Od poprzedniej paczki zmieniły się dwa pliki w `zrodla-css/css/`:
 
 ## Dojdzie później
 
-- link do nowej wersji filmu promocyjnego (punkt 6),
-- Regulamin Pracy Bocznicy (punkt 4).
+- link do nowej wersji filmu promocyjnego (punkt 6).
