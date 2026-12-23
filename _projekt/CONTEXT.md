@@ -54,8 +54,8 @@ Ostatnia aktualizacja: 18.12.2026
 
 ## Feedback klienta 23.12.2026
 - Wygląd zaakceptowany („bardzo ładnie, bardziej profesjonalny”).
-- Dokumenty (folder `update/silekol/` na Macu): podpięte 5 PDF-ów w `uploads/2026/12/dokumenty/` (Terminal Information Booklet, GMP+, GMP+ GMO, ISO 9001, Taryfa). GMP to dwa osobne certyfikaty, więc na liście jest 7 pozycji.
-- „Dokument w przygotowaniu”: OWS (plik od klienta ma 0 bajtów) i Regulamin Pracy Bocznicy (wersja na „Andreas” sp. z o.o., bez podpisów, z prywatnym e-mailem doradcy) – czekają na klienta.
-- Do potwierdzenia: certyfikat ISO wystawiony na ANDREAS Sp. z o.o.; w Taryfie jest stary e-mail snop@andreas.szczecin.pl.
+- Dokumenty (folder `update/silekol/` na Macu): podpięte 6 PDF-ów w `uploads/2026/12/dokumenty/` (Terminal Information Booklet, GMP+, GMP+ GMO, ISO 9001, OWS, Taryfa). GMP to dwa osobne certyfikaty, więc na liście jest 7 pozycji.
+- „Dokument w przygotowaniu”: Regulamin Pracy Bocznicy (wersja na „Andreas” sp. z o.o., bez podpisów, z prywatnym e-mailem doradcy) – czeka na klienta.
+- Do potwierdzenia: certyfikat ISO wystawiony na ANDREAS Sp. z o.o.; w Taryfie i OWS jest stary e-mail snop@andreas.szczecin.pl.
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron` (dron 2.10.2026) z trawą uzupełnioną skryptem `foto/trawa.py` i korektą preset 5.
-- Do dosłania: poprawny OWS, aktualny regulamin, link do Kroniki TVP (drugi film to duplikat), adresy LinkedIn i YouTube.
+- Do dosłania: aktualny regulamin, link do Kroniki TVP (drugi film to duplikat), adresy LinkedIn i YouTube.

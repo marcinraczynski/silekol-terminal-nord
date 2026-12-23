@@ -612,12 +612,12 @@ def kontakt():
 </section>'''
 
 def dokumenty():
-    # lista i kolejność od klienta (23.12.2026); None = brak pliku do publikacji (OWS: pusty plik, regulamin: stara nazwa spółki)
+    # lista i kolejność od klienta (23.12.2026); None = brak pliku do publikacji (regulamin: stara nazwa spółki)
     docs = [('Terminal Information Booklet', 'terminal-information-booklet', '1,4 MB'),
             ('Certyfikat GMP+', 'certyfikat-gmp', '0,3 MB'),
             ('Certyfikat GMP+ GMO', 'certyfikat-gmp-gmo', '0,3 MB'),
             ('Certyfikat ISO 9001', 'certyfikat-iso-9001', '0,3 MB'),
-            ('Ogólne Zasady Przeładunku i Składowania (OWS)', None, ''),
+            ('Ogólne Zasady Przeładunku i Składowania (OWS)', 'ogolne-zasady-przeladunku-i-skladowania', '0,4 MB'),
             ('Regulamin Pracy Bocznicy', None, ''),
             ('Taryfa Opłat Portowych', 'taryfa-oplat-portowych', '0,3 MB')]
     def item(t, f, size):
