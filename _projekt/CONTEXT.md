@@ -20,13 +20,13 @@ Ostatnia aktualizacja: 18.12.2026
 - Znak rozpoznawczy: duży zaokrąglony prawy dolny róg (`--radius-signature: 3.5rem`) na zdjęciach i kartach. Bez logo „S” w tle i bez ikony statku.
 - Skala nagłówków: `h-display` (hero), `h-page` (H1 podstron), `h-section` (H2), `h-card` (H3) + `eyebrow` (zielone wersaliki, BEZ kreski – Marcin: kreski kojarzą się z AI). Unikamy myślników (–) w nagłówkach i własnych tekstach.
 - Hero strony głównej: oryginalna panorama terminalu (silekol-design-terminal-panorama.jpg) – klient ją lubi.
-- Ikony social w top barze i stopce to na razie placeholder (`#`): tylko LinkedIn (ustalenie Marcina z klientem 23.12, YouTube usunięty). Facebook (23.12) i Instagram (18.12) usunięte decyzją Marcina. Klient chce linków do profili Silekolu – czekamy na adresy.
+- Ikony social w top barze i stopce prowadzą do https://www.linkedin.com/company/silekol/ i https://www.youtube.com/@SilekolTerminalNord (adresy od Marcina 23.12). Facebook (23.12) i Instagram (18.12) usunięte decyzją Marcina. Klient chce linków do profili Silekolu – czekamy na adresy.
 - Telefon: +48 695 888 550 (top bar, stopka, Kontakt). Domena: silekolnord.pl (e-mail snop@silekolnord.pl). Stara domena andreas.szczecin.pl nie występuje nigdzie.
 - Hero strony głównej od tabletu: wysokość = okno minus header i wystająca część pasa liczb, żeby liczby były widoczne bez przewijania.
 - Zdjęcia przy sekcjach wyrównane do górnej krawędzi H2 (nie eyebrow): Home „O terminalu”, tabela rat w Infrastrukturze. Firma: zdjęcie na wysokość kolumny tekstu, kadr przycinany od góry.
 - Infrastruktura, Nabrzeże: wiersz 1 = nagłówek + opis | zdjęcie, wiersz 2 = dwa boksy Snop N / Snop S.
 - Materiały promocyjne: loga sponsorów w dużych kwadratowych kaflach (pliki źródłowe są małe – ostrzejsze wersje SVG/PNG od klienta).
-- Header: granatowy top bar (adres, telefon, e-mail, Grupa Silekol, social LinkedIn), menu 84 px, aktywna pozycja podkreślona gradientem, pozycje: Firma, Oferta, Dokumenty, Kontakt; „Kontakt” jako przycisk (`menu-item--cta`); „Panel Klienta” usunięty z góry i stopki (23.12), podmenu Oferta w 2 kolumnach.
+- Header: granatowy top bar (adres, telefon, e-mail, Grupa Silekol, social LinkedIn/YouTube), menu 84 px, aktywna pozycja podkreślona gradientem, pozycje: Firma, Oferta, Dokumenty, Kontakt; „Kontakt” jako przycisk (`menu-item--cta`); „Panel Klienta” usunięty z góry i stopki (23.12), podmenu Oferta w 2 kolumnach.
 - Logika: każda usługa/towar ma własną podstronę z H1 = nazwa i okruszkami. Układ od 1280 px: 3 kolumny (menu podstron | opis | „Zapytaj o ofertę”), 1024–1279 px: menu i zapytanie w lewej kolumnie, telefon: opis, zapytanie, menu. Home i menu linkują do `/oferta/#przeladunki` i `/oferta/#towary`.
 - Historia: pionowa oś czasu (linia po lewej, daty po lewej od linii na desktopie), finał 2026 = zielona karta wyrównana do lewej, linia kończy się na jej kropce.
 - Typografia: jednoliterowe spójniki/przyimki (a, i, o, u, w, z) sklejane z następnym słowem (&nbsp;, funkcja typo() w build.py – w WP do zrobienia filtrem lub ręcznie w ACF), nagłówki `text-wrap: balance`, akapity `text-wrap: pretty`.
@@ -57,12 +57,12 @@ Ostatnia aktualizacja: 18.12.2026
 - Dokumenty (folder `update/silekol/` na Macu): podpięte 7 PDF-ów w `uploads/2026/12/dokumenty/` (Terminal Information Booklet, GMP+, GMP+ GMO, ISO 9001, OWS, Taryfa, Informacja dla społeczeństwa). GMP to dwa osobne certyfikaty, więc na liście jest 8 pozycji.
 - „Dokument w przygotowaniu”: Regulamin Pracy Bocznicy (wersja na „Andreas” sp. z o.o., bez podpisów, z prywatnym e-mailem doradcy) – czeka na klienta.
 - ISO (na ANDREAS), Taryfa i OWS (stary e-mail) zostają bez zmian, decyzja Marcina 23.12. Klient dośle kolejne dokumenty; na stronie ma być to, co przysyła.
-- Pytanie do klienta: wydajność przeładunku (OWS: 1750 t/d wyładunek, 2800 t/d załadunek zbóż; strona: 4000–5000 i 2000).
+- Wydajność przeładunku: klient potwierdził, że liczby na stronie i w OWS zostają bez zmian.
 - Filmy: kanał https://www.youtube.com/@SilekolTerminalNord. Kronika TVP3 osadzona (`A4fMtQcRlaQ`). Film promocyjny nadal ze starego adresu (`l-KLoPVtl44`), nowy po publikacji z poprawionymi napisami.
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron` (dron 2.10.2026) z trawą uzupełnioną skryptem `foto/trawa.py` i korektą preset 5.
-- Do dosłania: aktualny regulamin (decyzja Marcina), nowy link do filmu promocyjnego, adres LinkedIn.
+- Do dosłania: aktualny regulamin (decyzja Marcina), nowy link do filmu promocyjnego.
 - Dane rejestrowe spółki (z dokumentów klienta): NIP 8510207856, REGON 810549800, KRS 0000109273. Na stronie ich jeszcze nie ma.
-- Na sam koniec: precyzyjna wiadomość dla deva ze wszystkimi zmianami (po linkach do filmów i LinkedIna oraz odpowiedzi o wydajności). Lista zmian zbierana w WDROZENIE-DEV.md, sekcja 23.12.
+- Paczka dla deva: `Silekol-Terminal-Nord_paczka-dev_2026-12-23.zip` (zastępuje v3), zmiany opisane w `README.md`. Brakuje w niej linku do nowego filmu promocyjnego i decyzji o regulaminie bocznicy.
 
 ## Google Analytics (23.12.2026)
 - Konto GA4 „Silekol Terminal Nord”, usługa silekolnord.pl, na nowym koncie Google „Silekol”. GA4: `G-G61W9R1YWP`, kontener GTM: `GTM-N6GLKXVD` (na stronie wstawiamy tylko kontener).

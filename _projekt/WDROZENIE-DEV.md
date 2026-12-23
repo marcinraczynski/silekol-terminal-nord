@@ -6,6 +6,8 @@ Prototyp jest statyczny (wygenerowany z Twojego eksportu Simply Static), ale kla
 
 ```
 paczka/
+  README.md                        zmiany z 23.12 krok po kroku (zacznij tutaj)
+  ANALYTICS-DEV.md                 Google Analytics i baner zgód
   prototyp/                        prototyp – otwórz prototyp/index.html (działa też z dysku)
   zrodla-css/app.css               → src/styles/app.css
   zrodla-css/css/_header.css       → src/styles/css/  (podmiana)
@@ -15,7 +17,8 @@ paczka/
   zrodla-css/css/_wysiwyg.css      → podmiana
   zrodla-css/css/_text.css         → podmiana
   zrodla-css/css/_fonts.css        → podmiana (ścieżki względne)
-  zdjecia-stn/                     → wp-content/uploads (zdjęcia klienta 960 i 1920 px + loga sponsorów)
+  do-wgrania/wp-content/uploads/   → wp-content/uploads (zdjęcia, loga sponsorów, dokumenty PDF)
+  zdjecie-pelna-rozdzielczosc/     zdjęcie z drona 4000 px, na zapas
   build/                           skrypt, którym generowany jest prototyp (podgląd znaczników)
 ```
 
@@ -29,7 +32,7 @@ Usunięty globalny hover `opacity: .82` na wszystkich linkach – każdy kompone
 
 ## Header (partial header)
 
-1. Nad dotychczasowym kontenerem dochodzi `.topbar` (adres, telefon, e-mail, Grupa Silekol, `.social`: tylko LinkedIn). Linki social do ACF Options.
+1. Nad dotychczasowym kontenerem dochodzi `.topbar` (adres, telefon, e-mail, Grupa Silekol, `.social`: LinkedIn i YouTube). Linki social do ACF Options.
 2. Kontener: `md:min-h-[120px]` → `md:min-h-[84px]`, logo dostaje klasę `site-header__logo`.
 3. Po `wp_nav_menu` wewnątrz `div.min-h-0` dodaj `.nav-extra` (widoczny tylko na mobile).
 4. **W panelu WP › Menu:**
@@ -76,7 +79,7 @@ Pomocnicze: `section`, `section--mist`, `section-head(--row)`, `h-section`, `h-c
 - Zdjęcie w historii: `stn/historia-terminal-*.jpg` (dawniej `historia-andreas-*`).
 
 ## Zdjęcia
-- Zdjęcia terminalu w `zdjecia-stn/` (i panorama / widok z lotu ptaka z `2026/11`) mają już korektę jasności, ciepła i nasycenia – wgraj je zamiast obecnych. Packshoty produktów i archiwalne zdjęcie elewatora są bez zmian.
+- Zdjęcia terminalu w `do-wgrania/wp-content/uploads/` (`2026/12/stn` oraz panorama i widok z lotu ptaka w `2026/11`) mają już korektę jasności, ciepła i nasycenia – wgraj je zamiast obecnych. Packshoty produktów i archiwalne zdjęcie elewatora są bez zmian.
 
 ## Inne
 - `<html lang="pl-PL">`, tytuł witryny „Silekol Terminal Nord”.
@@ -84,10 +87,4 @@ Pomocnicze: `section`, `section--mist`, `section-head(--row)`, `h-section`, `h-c
 - Tytuł strony „Oferta” zostaje jako `h1.sr-only` (jak było), w hero jest `<p class="h-page">`.
 
 ## Zmiany 23.12.2026 (feedback klienta)
-- Menu: Firma, Oferta, Dokumenty, Kontakt (przycisk). „Panel Klienta” znika z menu i stopki.
-- Social: tylko LinkedIn.
-- Dokumenty do pobrania: 8 pozycji, nazwy i kolejność jak w prototypie; pliki w `uploads/2026/12/dokumenty/`. Pozycja bez pliku (Regulamin Pracy Bocznicy) to `<div class="doc-item">` z opisem „Dokument w przygotowaniu”, bez linku.
-- Zdjęcie na stronie dokumentów: `stn/terminal-dron-1920.jpg` (kadr 4:5, `object-position: 53% 50%`).
-- Zmienione pliki: `css/_header.css` (ikona przycisku), `css/_components.css` (`a.doc-item:hover`), nagłówek, stopka, `dokumenty-do-pobrania`.
-- Google Analytics: osobna instrukcja `ANALYTICS-DEV.md` (kontener `GTM-N6GLKXVD` i baner zgód, tylko na silekolnord.pl). Prototyp nie ma ani kodu, ani banera.
-- Materiały promocyjne: drugi film to teraz Kronika TVP3, https://youtu.be/A4fMtQcRlaQ (embed `A4fMtQcRlaQ`). Link do filmu promocyjnego zmieni się po publikacji nowej wersji na kanale klienta.
+Pełna lista z gotowymi znacznikami i linkami jest w `README.md`.
