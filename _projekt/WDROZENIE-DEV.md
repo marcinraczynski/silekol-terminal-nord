@@ -90,3 +90,4 @@ Pomocnicze: `section`, `section--mist`, `section-head(--row)`, `h-section`, `h-c
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron-1920.jpg` (kadr 4:5, `object-position: 53% 50%`).
 - Zmienione pliki: `css/_header.css` (ikona przycisku), `css/_components.css` (`a.doc-item:hover`), nagłówek, stopka, `dokumenty-do-pobrania`.
 - Google Analytics: osobna instrukcja `ANALYTICS-DEV.md` (kontener `GTM-N6GLKXVD` i baner zgód, tylko na silekolnord.pl). Prototyp nie ma ani kodu, ani banera.
+- Materiały promocyjne: drugi film to teraz Kronika TVP3, https://youtu.be/A4fMtQcRlaQ (embed `A4fMtQcRlaQ`). Link do filmu promocyjnego zmieni się po publikacji nowej wersji na kanale klienta.

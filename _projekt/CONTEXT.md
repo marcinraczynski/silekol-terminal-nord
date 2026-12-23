@@ -58,9 +58,9 @@ Ostatnia aktualizacja: 18.12.2026
 - „Dokument w przygotowaniu”: Regulamin Pracy Bocznicy (wersja na „Andreas” sp. z o.o., bez podpisów, z prywatnym e-mailem doradcy) – czeka na klienta.
 - ISO (na ANDREAS), Taryfa i OWS (stary e-mail) zostają bez zmian, decyzja Marcina 23.12. Klient dośle kolejne dokumenty; na stronie ma być to, co przysyła.
 - Pytanie do klienta: wydajność przeładunku (OWS: 1750 t/d wyładunek, 2800 t/d załadunek zbóż; strona: 4000–5000 i 2000).
-- Filmy: Marcin założy kanał YouTube, sam wgra filmy i poda linki do osadzenia.
+- Filmy: kanał https://www.youtube.com/@SilekolTerminalNord. Kronika TVP3 osadzona (`A4fMtQcRlaQ`). Film promocyjny nadal ze starego adresu (`l-KLoPVtl44`), nowy po publikacji z poprawionymi napisami.
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron` (dron 2.10.2026) z trawą uzupełnioną skryptem `foto/trawa.py` i korektą preset 5.
-- Do dosłania: aktualny regulamin (decyzja Marcina), linki do filmów (drugi to duplikat), adres LinkedIn.
+- Do dosłania: aktualny regulamin (decyzja Marcina), nowy link do filmu promocyjnego, adres LinkedIn.
 - Dane rejestrowe spółki (z dokumentów klienta): NIP 8510207856, REGON 810549800, KRS 0000109273. Na stronie ich jeszcze nie ma.
 - Na sam koniec: precyzyjna wiadomość dla deva ze wszystkimi zmianami (po linkach do filmów i LinkedIna oraz odpowiedzi o wydajności). Lista zmian zbierana w WDROZENIE-DEV.md, sekcja 23.12.
 

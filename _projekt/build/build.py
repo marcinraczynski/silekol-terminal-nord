@@ -484,16 +484,16 @@ def infrastruktura():
 </section>'''
 
 def materialy():
-    v = lambda cap: f'''<figure class="video-card">
-   <div class="video-card__frame"><iframe title="{cap}" src="https://www.youtube.com/embed/l-KLoPVtl44?feature=oembed" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+    v = lambda cap, vid: f'''<figure class="video-card">
+   <div class="video-card__frame"><iframe title="{cap}" src="https://www.youtube.com/embed/{vid}?feature=oembed" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
    <figcaption>{cap}</figcaption>
   </figure>'''
     return 'flex', f'''
 {page_hero('Materiały promocyjne', [('Firma', '/firma/'), ('Materiały promocyjne', '')], eyebrow='Media', lead='Zapraszamy do zapoznania się z materiałami promocyjnymi prezentującymi Silekol Terminal Nord.')}
 <section class="section">
  <div class="site-container grid gap-6 lg:grid-cols-2">
-  {v('Film promocyjny z otwarcia Silekol Terminal Nord')}
-  {v('Silekol Terminal Nord w Kronice TVP')}
+  {v('Film promocyjny z otwarcia Silekol Terminal Nord', 'l-KLoPVtl44')}
+  {v('Silekol Terminal Nord w Kronice TVP', 'A4fMtQcRlaQ')}
  </div>
 </section>
 <section class="section section--mist" aria-labelledby="sport-title">
