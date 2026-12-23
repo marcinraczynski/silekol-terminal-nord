@@ -62,7 +62,7 @@ Ostatnia aktualizacja: 18.12.2026
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron` (dron 2.10.2026) z trawą uzupełnioną skryptem `foto/trawa.py` i korektą preset 5.
 - Do dosłania: nowy link do filmu promocyjnego.
 - Dane rejestrowe spółki (z dokumentów klienta): NIP 8510207856, REGON 810549800, KRS 0000109273. Na stronie ich jeszcze nie ma.
-- Paczka dla deva: `Silekol-Terminal-Nord_paczka-dev_2026-12-23_v2.zip` (zastępuje v3), zmiany opisane w `README.md`. Brakuje w niej tylko linku do nowego filmu promocyjnego.
+- Paczka dla deva `Silekol-Terminal-Nord_paczka-dev_2026-12-23.zip` wysłana przez Marcina 23.12 (zastępuje v3, zmiany w `README.md`). Osobno dosyłany jest `regulamin-pracy-bocznicy.pdf` (doszedł po wysłaniu). Zostaje link do nowego filmu promocyjnego.
 
 ## Google Analytics (23.12.2026)
 - Konto GA4 „Silekol Terminal Nord”, usługa silekolnord.pl, na nowym koncie Google „Silekol”. GA4: `G-G61W9R1YWP`, kontener GTM: `GTM-N6GLKXVD` (na stronie wstawiamy tylko kontener).
