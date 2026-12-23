@@ -637,7 +637,7 @@ def dokumenty():
 <section class="section">
  <div class="site-container grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16 lg:items-start">
   <ul class="doc-list">{items}</ul>
-  <div class="media-frame aspect-[4/5] max-lg:hidden"><img class="object-[34%_50%]" src="{img('terminal-dron')}" alt="Silekol Terminal Nord z lotu ptaka" loading="lazy" width="1920" height="1080"></div>
+  <div class="media-frame aspect-[4/5] max-lg:hidden"><img class="object-[53%_50%]" src="{img('terminal-dron')}" alt="Silekol Terminal Nord z lotu ptaka" loading="lazy" width="1920" height="1080"></div>
  </div>
 </section>'''
 
