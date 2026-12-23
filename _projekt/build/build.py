@@ -612,20 +612,32 @@ def kontakt():
 </section>'''
 
 def dokumenty():
-    # lista i kolejność od klienta (23.12.2026); pliki PDF jeszcze nie dotarły, stąd blank.pdf
-    docs = [('Terminal Information Booklet', 'PDF'), ('Certyfikaty GMP i GMP+GMO', 'PDF'), ('Certyfikat ISO', 'PDF'),
-            ('Ogólne Zasady Przeładunku i Składowania (OWS)', 'PDF'), ('Regulamin Pracy Bocznicy', 'PDF'), ('Taryfa Opłat Portowych', 'PDF')]
-    items = ''.join(f'''<li><a class="doc-item" href="/wp-content/uploads/2026/11/blank.pdf" target="_blank" rel="noopener">
+    # lista i kolejność od klienta (23.12.2026); None = brak pliku do publikacji (OWS: pusty plik, regulamin: stara nazwa spółki)
+    docs = [('Terminal Information Booklet', 'terminal-information-booklet', '1,4 MB'),
+            ('Certyfikat GMP+', 'certyfikat-gmp', '0,3 MB'),
+            ('Certyfikat GMP+ GMO', 'certyfikat-gmp-gmo', '0,3 MB'),
+            ('Certyfikat ISO 9001', 'certyfikat-iso-9001', '0,3 MB'),
+            ('Ogólne Zasady Przeładunku i Składowania (OWS)', None, ''),
+            ('Regulamin Pracy Bocznicy', None, ''),
+            ('Taryfa Opłat Portowych', 'taryfa-oplat-portowych', '0,3 MB')]
+    def item(t, f, size):
+        if not f:
+            return f'''<li><div class="doc-item">
      <span class="doc-item__icon">{icon('file-text')}</span>
-     <span>{t}<span class="doc-item__meta">{m}</span></span>
+     <span>{t}<span class="doc-item__meta">Dokument w przygotowaniu</span></span>
+    </div></li>'''
+        return f'''<li><a class="doc-item" href="/wp-content/uploads/2026/12/dokumenty/{f}.pdf" target="_blank" rel="noopener">
+     <span class="doc-item__icon">{icon('file-text')}</span>
+     <span>{t}<span class="doc-item__meta">PDF, {size}</span></span>
      <span class="doc-item__dl" aria-hidden="true">{icon('download')}</span>
-    </a></li>''' for t, m in docs)
+    </a></li>'''
+    items = ''.join(item(*d) for d in docs)
     return 'flex', f'''
 {page_hero('Dokumenty do pobrania', [('Dokumenty do pobrania', '')], eyebrow='Dla klientów i kontrahentów', lead='Certyfikaty, regulaminy, taryfa opłat i informacje o terminalu.')}
 <section class="section">
  <div class="site-container grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16 lg:items-start">
   <ul class="doc-list">{items}</ul>
-  <div class="media-frame aspect-[4/5] max-lg:hidden"><img class="object-[45%_50%]" src="{img('terminal-lotnicze')}" alt="Silekol Terminal Nord z lotu ptaka" loading="lazy" width="1920" height="1080"></div>
+  <div class="media-frame aspect-[4/5] max-lg:hidden"><img class="object-[34%_50%]" src="{img('terminal-dron')}" alt="Silekol Terminal Nord z lotu ptaka" loading="lazy" width="1920" height="1080"></div>
  </div>
 </section>'''
 

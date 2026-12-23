@@ -1001,7 +1001,7 @@
     line-height: 1.35;
   }
 
-  .doc-item:hover {
+  a.doc-item:hover {
     border-color: var(--color-main);
     box-shadow: var(--shadow-card);
   }
