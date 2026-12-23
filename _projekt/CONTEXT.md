@@ -20,13 +20,13 @@ Ostatnia aktualizacja: 18.12.2026
 - Znak rozpoznawczy: duży zaokrąglony prawy dolny róg (`--radius-signature: 3.5rem`) na zdjęciach i kartach. Bez logo „S” w tle i bez ikony statku.
 - Skala nagłówków: `h-display` (hero), `h-page` (H1 podstron), `h-section` (H2), `h-card` (H3) + `eyebrow` (zielone wersaliki, BEZ kreski – Marcin: kreski kojarzą się z AI). Unikamy myślników (–) w nagłówkach i własnych tekstach.
 - Hero strony głównej: oryginalna panorama terminalu (silekol-design-terminal-panorama.jpg) – klient ją lubi.
-- Ikony social w top barze i stopce to placeholdery (`#`): LinkedIn i YouTube. Facebook (23.12) i Instagram (18.12) usunięte decyzją Marcina. Klient chce linków do profili Silekolu – czekamy na adresy.
+- Ikony social w top barze i stopce to na razie placeholder (`#`): tylko LinkedIn (ustalenie Marcina z klientem 23.12, YouTube usunięty). Facebook (23.12) i Instagram (18.12) usunięte decyzją Marcina. Klient chce linków do profili Silekolu – czekamy na adresy.
 - Telefon: +48 695 888 550 (top bar, stopka, Kontakt). Domena: silekolnord.pl (e-mail snop@silekolnord.pl). Stara domena andreas.szczecin.pl nie występuje nigdzie.
 - Hero strony głównej od tabletu: wysokość = okno minus header i wystająca część pasa liczb, żeby liczby były widoczne bez przewijania.
 - Zdjęcia przy sekcjach wyrównane do górnej krawędzi H2 (nie eyebrow): Home „O terminalu”, tabela rat w Infrastrukturze. Firma: zdjęcie na wysokość kolumny tekstu, kadr przycinany od góry.
 - Infrastruktura, Nabrzeże: wiersz 1 = nagłówek + opis | zdjęcie, wiersz 2 = dwa boksy Snop N / Snop S.
 - Materiały promocyjne: loga sponsorów w dużych kwadratowych kaflach (pliki źródłowe są małe – ostrzejsze wersje SVG/PNG od klienta).
-- Header: granatowy top bar (adres, telefon, e-mail, Grupa Silekol, social LinkedIn/YT), menu 84 px, aktywna pozycja podkreślona gradientem, pozycje: Firma, Oferta, Dokumenty, Kontakt; „Kontakt” jako przycisk (`menu-item--cta`); „Panel Klienta” usunięty z góry i stopki (23.12), podmenu Oferta w 2 kolumnach.
+- Header: granatowy top bar (adres, telefon, e-mail, Grupa Silekol, social LinkedIn), menu 84 px, aktywna pozycja podkreślona gradientem, pozycje: Firma, Oferta, Dokumenty, Kontakt; „Kontakt” jako przycisk (`menu-item--cta`); „Panel Klienta” usunięty z góry i stopki (23.12), podmenu Oferta w 2 kolumnach.
 - Logika: każda usługa/towar ma własną podstronę z H1 = nazwa i okruszkami. Układ od 1280 px: 3 kolumny (menu podstron | opis | „Zapytaj o ofertę”), 1024–1279 px: menu i zapytanie w lewej kolumnie, telefon: opis, zapytanie, menu. Home i menu linkują do `/oferta/#przeladunki` i `/oferta/#towary`.
 - Historia: pionowa oś czasu (linia po lewej, daty po lewej od linii na desktopie), finał 2026 = zielona karta wyrównana do lewej, linia kończy się na jej kropce.
 - Typografia: jednoliterowe spójniki/przyimki (a, i, o, u, w, z) sklejane z następnym słowem (&nbsp;, funkcja typo() w build.py – w WP do zrobienia filtrem lub ręcznie w ACF), nagłówki `text-wrap: balance`, akapity `text-wrap: pretty`.
@@ -56,6 +56,8 @@ Ostatnia aktualizacja: 18.12.2026
 - Wygląd zaakceptowany („bardzo ładnie, bardziej profesjonalny”).
 - Dokumenty (folder `update/silekol/` na Macu): podpięte 6 PDF-ów w `uploads/2026/12/dokumenty/` (Terminal Information Booklet, GMP+, GMP+ GMO, ISO 9001, OWS, Taryfa). GMP to dwa osobne certyfikaty, więc na liście jest 7 pozycji.
 - „Dokument w przygotowaniu”: Regulamin Pracy Bocznicy (wersja na „Andreas” sp. z o.o., bez podpisów, z prywatnym e-mailem doradcy) – czeka na klienta.
-- Do potwierdzenia: certyfikat ISO wystawiony na ANDREAS Sp. z o.o.; w Taryfie i OWS jest stary e-mail snop@andreas.szczecin.pl.
+- ISO (na ANDREAS), Taryfa i OWS (stary e-mail) zostają bez zmian, decyzja Marcina 23.12. Klient dośle kolejne dokumenty; na stronie ma być to, co przysyła.
+- Pytanie do klienta: wydajność przeładunku (OWS: 1750 t/d wyładunek, 2800 t/d załadunek zbóż; strona: 4000–5000 i 2000).
+- Filmy: Marcin założy kanał YouTube, sam wgra filmy i poda linki do osadzenia.
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron` (dron 2.10.2026) z trawą uzupełnioną skryptem `foto/trawa.py` i korektą preset 5.
-- Do dosłania: aktualny regulamin, link do Kroniki TVP (drugi film to duplikat), adresy LinkedIn i YouTube.
+- Do dosłania: aktualny regulamin (decyzja Marcina), linki do filmów (drugi to duplikat), adres LinkedIn.

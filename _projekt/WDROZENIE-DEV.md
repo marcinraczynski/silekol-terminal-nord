@@ -29,7 +29,7 @@ Usunięty globalny hover `opacity: .82` na wszystkich linkach – każdy kompone
 
 ## Header (partial header)
 
-1. Nad dotychczasowym kontenerem dochodzi `.topbar` (adres, telefon, e-mail, Grupa Silekol, `.social`: LinkedIn i YouTube – bez Facebooka i Instagrama). Linki social do ACF Options.
+1. Nad dotychczasowym kontenerem dochodzi `.topbar` (adres, telefon, e-mail, Grupa Silekol, `.social`: tylko LinkedIn). Linki social do ACF Options.
 2. Kontener: `md:min-h-[120px]` → `md:min-h-[84px]`, logo dostaje klasę `site-header__logo`.
 3. Po `wp_nav_menu` wewnątrz `div.min-h-0` dodaj `.nav-extra` (widoczny tylko na mobile).
 4. **W panelu WP › Menu:**
@@ -85,7 +85,7 @@ Pomocnicze: `section`, `section--mist`, `section-head(--row)`, `h-section`, `h-c
 
 ## Zmiany 23.12.2026 (feedback klienta)
 - Menu: Firma, Oferta, Dokumenty, Kontakt (przycisk). „Panel Klienta” znika z menu i stopki.
-- Social: tylko LinkedIn i YouTube.
+- Social: tylko LinkedIn.
 - Dokumenty do pobrania: 7 pozycji, nazwy i kolejność jak w prototypie; pliki w `uploads/2026/12/dokumenty/`. Pozycja bez pliku (Regulamin Pracy Bocznicy) to `<div class="doc-item">` z opisem „Dokument w przygotowaniu”, bez linku.
 - Zdjęcie na stronie dokumentów: `stn/terminal-dron-1920.jpg` (kadr 4:5, `object-position: 53% 50%`).
 - Zmienione pliki: `css/_header.css` (ikona przycisku), `css/_components.css` (`a.doc-item:hover`), nagłówek, stopka, `dokumenty-do-pobrania`.
