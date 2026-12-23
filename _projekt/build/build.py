@@ -33,7 +33,7 @@ SI['li'] = ('M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0
             '24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z')
 
 def social(extra=''):
-    items = [('li', 'LinkedIn'), ('fb', 'Facebook'), ('yt', 'YouTube')]
+    items = [('li', 'LinkedIn'), ('yt', 'YouTube')]
     lis = ''.join(
         f'<li><a href="#" aria-label="Silekol Terminal Nord w serwisie {n}" target="_blank" rel="noopener">'
         f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{SI[k]}"/></svg></a></li>' for k, n in items)
@@ -82,8 +82,7 @@ def header(active):
    </ul>
    <div class="topbar__right">
     <ul class="topbar__list">
-     <li><a href="/dokumenty-do-pobrania/">{icon('file-text')}Dokumenty do pobrania</a></li>
-     <li class="topbar__hide-md"><a href="https://silekol.pl/" target="_blank" rel="noopener">{icon('globe')}Grupa Silekol</a></li>
+     <li><a href="https://silekol.pl/" target="_blank" rel="noopener">{icon('globe')}Grupa Silekol</a></li>
     </ul>
     <span class="topbar__divider" aria-hidden="true"></span>
     {social()}
@@ -123,12 +122,12 @@ def header(active):
 </li>
 </ul>
 </li>
-<li id="menu-item-163" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-163"><a href="/kontakt/"{cur('kontakt')}>Kontakt</a></li>
-<li id="menu-item-166" class="menu-item menu-item-type-custom menu-item-object-custom menu-item--cta menu-item-166"><a href="https://silekol.pl/">Panel Klienta</a></li>
+<li id="menu-item-dokumenty" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-dokumenty"><a href="/dokumenty-do-pobrania/"{cur('dokumenty-do-pobrania')}>Dokumenty</a></li>
+<li id="menu-item-163" class="menu-item menu-item-type-post_type menu-item-object-page menu-item--cta menu-item-163"><a href="/kontakt/"{cur('kontakt')}>Kontakt</a></li>
 </ul>
  <div class="nav-extra">
   <a href="mailto:{EMAIL}" class="inline-flex items-center gap-2">{icon('mail', 'size-4 text-accent')}{EMAIL}</a>
-  <a href="/dokumenty-do-pobrania/" class="inline-flex items-center gap-2">{icon('file-text', 'size-4 text-accent')}Dokumenty do pobrania</a>
+  <a href="tel:{PHONE.replace(' ', '')}" class="inline-flex items-center gap-2">{icon('phone', 'size-4 text-accent')}{PHONE}</a>
   {social()}
  </div>
  </div>
@@ -190,7 +189,6 @@ def footer(cta=True):
   <p>© 2026 Silekol Terminal Nord. Wszelkie prawa zastrzeżone.</p>
   <ul>
    <li><a href="/polityka-prywatnosci/">Polityka prywatności</a></li>
-   <li><a href="https://silekol.pl/">Panel Klienta</a></li>
    <li><a href="https://silekol.pl/" target="_blank" rel="noopener">silekol.pl</a></li>
   </ul>
  </div>
@@ -614,19 +612,20 @@ def kontakt():
 </section>'''
 
 def dokumenty():
-    docs = [('Certyfikaty GMP i ISO', 'PDF'), ('Opłaty portowe', 'PDF'), ('Regulamin bocznicy', 'PDF'), ('OWS', 'PDF'),
-            ('Informacja bezpieczeństwa i inne dokumenty wymagane przez kontrole obiektów portowych', 'PDF')]
+    # lista i kolejność od klienta (23.12.2026); pliki PDF jeszcze nie dotarły, stąd blank.pdf
+    docs = [('Terminal Information Booklet', 'PDF'), ('Certyfikaty GMP i GMP+GMO', 'PDF'), ('Certyfikat ISO', 'PDF'),
+            ('Ogólne Zasady Przeładunku i Składowania (OWS)', 'PDF'), ('Regulamin Pracy Bocznicy', 'PDF'), ('Taryfa Opłat Portowych', 'PDF')]
     items = ''.join(f'''<li><a class="doc-item" href="/wp-content/uploads/2026/11/blank.pdf" target="_blank" rel="noopener">
      <span class="doc-item__icon">{icon('file-text')}</span>
      <span>{t}<span class="doc-item__meta">{m}</span></span>
      <span class="doc-item__dl" aria-hidden="true">{icon('download')}</span>
     </a></li>''' for t, m in docs)
     return 'flex', f'''
-{page_hero('Dokumenty do pobrania', [('Dokumenty do pobrania', '')], eyebrow='Dla klientów i kontrahentów', lead='Certyfikaty, opłaty, regulaminy i informacje wymagane przez kontrole obiektów portowych.')}
+{page_hero('Dokumenty do pobrania', [('Dokumenty do pobrania', '')], eyebrow='Dla klientów i kontrahentów', lead='Certyfikaty, regulaminy, taryfa opłat i informacje o terminalu.')}
 <section class="section">
  <div class="site-container grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16 lg:items-start">
   <ul class="doc-list">{items}</ul>
-  <div class="media-frame aspect-[4/5] max-lg:hidden"><img src="/wp-content/uploads/2026/11/silekol-design-terminal-z-lotu-ptaka.jpg" alt="Terminal z lotu ptaka" loading="lazy" width="721" height="967"></div>
+  <div class="media-frame aspect-[4/5] max-lg:hidden"><img class="object-[45%_50%]" src="{img('terminal-lotnicze')}" alt="Silekol Terminal Nord z lotu ptaka" loading="lazy" width="1920" height="1080"></div>
  </div>
 </section>'''
 
@@ -648,7 +647,7 @@ PAGES = {
     'materialy-promocyjne': ('Materiały promocyjne', materialy, 'materialy-promocyjne'),
     'oferta': ('Oferta', oferta, 'oferta'),
     'kontakt': ('Kontakt', kontakt, 'kontakt'),
-    'dokumenty-do-pobrania': ('Dokumenty do pobrania', dokumenty, None),
+    'dokumenty-do-pobrania': ('Dokumenty do pobrania', dokumenty, 'dokumenty-do-pobrania'),
     'polityka-prywatnosci': ('Polityka prywatności', polityka, None),
 }
 for s, t, *_ in PRZELADUNKI + [(a, b, c) for a, b, c, _ in TOWARY]:

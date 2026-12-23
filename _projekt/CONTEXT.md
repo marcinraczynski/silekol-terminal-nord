@@ -20,13 +20,13 @@ Ostatnia aktualizacja: 18.12.2026
 - Znak rozpoznawczy: duży zaokrąglony prawy dolny róg (`--radius-signature: 3.5rem`) na zdjęciach i kartach. Bez logo „S” w tle i bez ikony statku.
 - Skala nagłówków: `h-display` (hero), `h-page` (H1 podstron), `h-section` (H2), `h-card` (H3) + `eyebrow` (zielone wersaliki, BEZ kreski – Marcin: kreski kojarzą się z AI). Unikamy myślników (–) w nagłówkach i własnych tekstach.
 - Hero strony głównej: oryginalna panorama terminalu (silekol-design-terminal-panorama.jpg) – klient ją lubi.
-- Ikony social w top barze i stopce to placeholdery (`#`): LinkedIn, Facebook, YouTube. Instagrama klient nie ma (usunięty 18.12).
+- Ikony social w top barze i stopce to placeholdery (`#`): LinkedIn i YouTube. Facebook (23.12) i Instagram (18.12) usunięte decyzją Marcina. Klient chce linków do profili Silekolu – czekamy na adresy.
 - Telefon: +48 695 888 550 (top bar, stopka, Kontakt). Domena: silekolnord.pl (e-mail snop@silekolnord.pl). Stara domena andreas.szczecin.pl nie występuje nigdzie.
 - Hero strony głównej od tabletu: wysokość = okno minus header i wystająca część pasa liczb, żeby liczby były widoczne bez przewijania.
 - Zdjęcia przy sekcjach wyrównane do górnej krawędzi H2 (nie eyebrow): Home „O terminalu”, tabela rat w Infrastrukturze. Firma: zdjęcie na wysokość kolumny tekstu, kadr przycinany od góry.
 - Infrastruktura, Nabrzeże: wiersz 1 = nagłówek + opis | zdjęcie, wiersz 2 = dwa boksy Snop N / Snop S.
 - Materiały promocyjne: loga sponsorów w dużych kwadratowych kaflach (pliki źródłowe są małe – ostrzejsze wersje SVG/PNG od klienta).
-- Header: granatowy top bar (adres, telefon, e-mail, Dokumenty, Grupa Silekol, social LinkedIn/FB/YT), menu 84 px, aktywna pozycja podkreślona gradientem, „Panel Klienta” jako przycisk (`menu-item--cta`), podmenu Oferta w 2 kolumnach.
+- Header: granatowy top bar (adres, telefon, e-mail, Grupa Silekol, social LinkedIn/YT), menu 84 px, aktywna pozycja podkreślona gradientem, pozycje: Firma, Oferta, Dokumenty, Kontakt; „Kontakt” jako przycisk (`menu-item--cta`); „Panel Klienta” usunięty z góry i stopki (23.12), podmenu Oferta w 2 kolumnach.
 - Logika: każda usługa/towar ma własną podstronę z H1 = nazwa i okruszkami. Układ od 1280 px: 3 kolumny (menu podstron | opis | „Zapytaj o ofertę”), 1024–1279 px: menu i zapytanie w lewej kolumnie, telefon: opis, zapytanie, menu. Home i menu linkują do `/oferta/#przeladunki` i `/oferta/#towary`.
 - Historia: pionowa oś czasu (linia po lewej, daty po lewej od linii na desktopie), finał 2026 = zielona karta wyrównana do lewej, linia kończy się na jej kropce.
 - Typografia: jednoliterowe spójniki/przyimki (a, i, o, u, w, z) sklejane z następnym słowem (&nbsp;, funkcja typo() w build.py – w WP do zrobienia filtrem lub ręcznie w ACF), nagłówki `text-wrap: balance`, akapity `text-wrap: pretty`.
@@ -51,3 +51,9 @@ Ostatnia aktualizacja: 18.12.2026
 
 ## Jak odbudować prototyp
 `build/make.sh` (wymaga Pythona 3, Node + tailwindcss 4, lucide-static, simple-icons) – generuje `out/silekol` z oryginalnego eksportu i `zrodla-css`.
+
+## Feedback klienta 23.12.2026
+- Wygląd zaakceptowany („bardzo ładnie, bardziej profesjonalny”).
+- Dokumenty: 6 pozycji z listy klienta (Terminal Information Booklet, GMP i GMP+GMO, ISO, OWS, Regulamin Pracy Bocznicy, Taryfa Opłat Portowych). PDF-y nie dotarły, linki nadal do blank.pdf.
+- Zdjęcie na stronie dokumentów: stary terminal zastąpiony lotniczym STN (`terminal-lotnicze`), tymczasowo; klient miał przysłać swoje propozycje.
+- Do dosłania: 6 PDF-ów, zdjęcia, link do Kroniki TVP (drugi film to duplikat), adresy LinkedIn i YouTube.
